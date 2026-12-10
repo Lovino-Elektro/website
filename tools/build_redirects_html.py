@@ -1,7 +1,7 @@
-"""Erzeugt Weiterleitungsseiten für alte WordPress-Adressen in site/ (GitHub Pages kennt keine Server-Weiterleitungen).
+"""Erzeugt Weiterleitungsseiten für alte WordPress-Adressen in docs/ (GitHub Pages kennt keine Server-Weiterleitungen).
 Ziele zeigen auf die heutige Startseite mit Anker; sobald Unterseiten existieren, hier die Zuordnung anpassen."""
 import csv, pathlib, html
-SITE = pathlib.Path('site'); BASE = 'https://lovinoelektro.ch'
+SITE = pathlib.Path('docs'); BASE = 'https://lovinoelektro.ch'
 def target(neu, bereich):
     if neu.startswith('/impressum'): return '/impressum.html'
     if neu.startswith('/datenschutz'): return '/datenschutz.html'
@@ -13,7 +13,7 @@ def target(neu, bereich):
     if neu.startswith('/weitere-leistungen'): return '/#service'
     return '/'
 n = 0; skipped = []
-for r in csv.DictReader(open('docs/redirects.csv', encoding='utf-8')):
+for r in csv.DictReader(open('projekt/redirects.csv', encoding='utf-8')):
     alt = r['alt']
     if r['status'] != '301' or '*' in alt or not alt.endswith('/') or alt == '/':
         if r['status'] == '301': skipped.append(alt)

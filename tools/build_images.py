@@ -1,8 +1,8 @@
-"""Erzeugt WebP-Bilder in mehreren Breiten für site/assets/img aus den Originalen in archive/."""
+"""Erzeugt WebP-Bilder in mehreren Breiten für docs/assets/img aus den Originalen in archive/."""
 import pathlib
 from PIL import Image
 M = 'archive/media/'; MI = 'archive/mirror/lovinoelektro.ch/wp-content/uploads/'
-out = pathlib.Path('site/assets/img')
+out = pathlib.Path('docs/assets/img')
 # name: (quelle, breiten, seitenverhältnis oder None)
 JOBS = {
  'servicewagen': (M+'2019/03/slide_03_lieferwagen.jpg', [640, 1140], None),

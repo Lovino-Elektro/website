@@ -18,7 +18,7 @@ Kennzeichnung: **[gemessen]** = per Playwright-Skript im Browser ermittelt · **
 | reactbits.dev | Startseite | gemessen |
 | ui.shadcn.com/docs/skills | Doku-Seite | gemessen |
 
-Messaufbau: Chromium (Playwright), 1440 × 900, `networkidle` + 1,5 s, danach einmal ganz durchgescrollt. «Erstes Laden» = vor dem Scrollen, «gesamt» = nach dem Scrollen. Skript: `tools/measure.js`, Rohdaten: `docs/audit/messwerte.json`.
+Messaufbau: Chromium (Playwright), 1440 × 900, `networkidle` + 1,5 s, danach einmal ganz durchgescrollt. «Erstes Laden» = vor dem Scrollen, «gesamt» = nach dem Scrollen. Skript: `tools/measure.js`, Rohdaten: `projekt/audit/messwerte.json`.
 
 ## Messwerte
 
@@ -48,7 +48,7 @@ Alle Werte [gemessen]. Der Knopf ist jeweils der erste gefüllte Link oder Butto
 
 ## Neu umgesetzt
 
-Mockup in `site/` (eine HTML-Datei, `assets/site.css`, `assets/site.js`, kein Build-Schritt). Aufbau auf V3.
+Mockup in `docs/` (eine HTML-Datei, `assets/site.css`, `assets/site.js`, kein Build-Schritt). Aufbau auf V3.
 
 | Nr. | Änderung | Herkunft | Nachweis |
 |---|---|---|---|
@@ -76,9 +76,9 @@ Mockup in `site/` (eine HTML-Datei, `assets/site.css`, `assets/site.js`, kein Bu
 | **Lovino Mockup (nachher), gzip** | 9 357 | 541 | 14 / 15 | **205 / 228** | 0 / 0 | 56 px, 700 | Barlow Semi Condensed, Barlow (lokal) | 48, 6px, 17px | 5 |
 | Lovino Mockup, ungezippt | 9 357 | 541 | 14 / 15 | 267 / 290 | 0 / 0 | 56 px, 700 | wie oben | wie oben | 5 |
 
-Alle Werte [gemessen], `tools/measure.js`, Rohdaten `docs/audit/messwerte-site-gzip.json`. GitHub Pages liefert HTML, CSS, JS und SVG gzip-komprimiert aus; `tools/serve-gzip.js` bildet das lokal nach. Chrome lädt Lazy-Bilder bereits rund 1250 px vor dem Sichtbereich, deshalb zählen zwei Kapitelfotos zur Erstlast. Der Wert «Knopf» der Messung erfasst den Skip-Link (51 px); die Aktionsknöpfe sind 48 px hoch.
+Alle Werte [gemessen], `tools/measure.js`, Rohdaten `projekt/audit/messwerte-site-gzip.json`. GitHub Pages liefert HTML, CSS, JS und SVG gzip-komprimiert aus; `tools/serve-gzip.js` bildet das lokal nach. Chrome lädt Lazy-Bilder bereits rund 1250 px vor dem Sichtbereich, deshalb zählen zwei Kapitelfotos zur Erstlast. Der Wert «Knopf» der Messung erfasst den Skip-Link (51 px); die Aktionsknöpfe sind 48 px hoch.
 
-**Prüfung nachher** [gemessen, `tools/audit.js` und `tools/functest.js`, Rohdaten `docs/audit/screens/site-final.json`, `docs/audit/funktionstest.json`]:
+**Prüfung nachher** [gemessen, `tools/audit.js` und `tools/functest.js`, Rohdaten `projekt/audit/screens/site-final.json`, `projekt/audit/funktionstest.json`]:
 
 | Prüfung | Vorher (V3) | Nachher |
 |---|---|---|
@@ -122,7 +122,7 @@ Ein zweiter Agent hat Code und Seite ohne Kenntnis meiner Ergebnisse geprüft (2
 
 Nicht umgesetzt: Domain-Unterschied lovinoelektro.ch (Website) und lovino-elektro.ch (E-Mail) ist so vorgegeben; «ein bis zwei Lernende» stammt von der alten Seite und ist beim Kunden zu bestätigen; Conversion-Labels fehlen weiterhin (siehe Offen).
 
-Screenshots: `docs/audit/screens/site-desktop-start.jpg`, `site-desktop-ganz.jpg`, `site-mobil-start.jpg`, `site-mobil-ganz.jpg`.
+Screenshots: `projekt/audit/screens/site-desktop-start.jpg`, `site-desktop-ganz.jpg`, `site-mobil-start.jpg`, `site-mobil-ganz.jpg`.
 
 ## Prüfliste
 
@@ -286,9 +286,9 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 
 | Punkt | Wer | Hinweis |
 |---|---|---|
-| Conversion-Labels für Anruf und Formular | Lovino / Google-Ads-Konto | In `site/assets/site.js` bei `CONV` eintragen |
+| Conversion-Labels für Anruf und Formular | Lovino / Google-Ads-Konto | In `docs/assets/site.js` bei `CONV` eintragen |
 | Google Ads mit Banner vs. cookielose Statistik | Lovino | Banner ist gebaut; cookielose Statistik ist damit nicht nötig, aber möglich |
-| Datenschutzerklärung rechtlich prüfen | Lovino | Entwurf liegt in `site/datenschutz.html` |
+| Datenschutzerklärung rechtlich prüfen | Lovino | Entwurf liegt in `docs/datenschutz.html` |
 | Anzahl Lernende bestätigen («ein bis zwei») | Lovino | Text Karriere |
 | UID aus dem Handelsregister | Claude | Platzhalter im Impressum, danach JSON-LD (`taxID`) |
 | Video | Lovino | Datei liefern, dann `data-video` setzen |
@@ -296,5 +296,5 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 | Formspree oder bei mailto bleiben | Lovino | mailto braucht ein Mailprogramm auf dem Gerät |
 | Cache-Header | – | GitHub Pages nicht konfigurierbar (Regel 49) |
 | Warnung beim Verlassen mit ungesendeten Eingaben | – | Regel 135 teilweise; bewusst weggelassen, Werte bleiben im Dialog erhalten |
-| Unterseiten (Service, Umbau, Alarm einzeln) | Claude | Laut Struktur `docs/03-struktur.md`, nach Freigabe des Mockups |
+| Unterseiten (Service, Umbau, Alarm einzeln) | Claude | Laut Struktur `projekt/03-struktur.md`, nach Freigabe des Mockups |
 | Default-Branch auf `main` stellen | Lovino | Nur in den GitHub-Einstellungen möglich |

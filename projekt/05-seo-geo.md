@@ -19,7 +19,7 @@ Die neue Seite besteht aus reinem, statischem HTML: eine Datei pro Seite, eine C
 
 ## Technik
 
-**robots.txt.** Alle Suchmaschinen und KI-Crawler dürfen alles lesen. Für einen lokalen Handwerksbetrieb zählt Sichtbarkeit mehr als Schutz der Texte. Entwurf: `docs/seo/robots.txt`.
+**robots.txt.** Alle Suchmaschinen und KI-Crawler dürfen alles lesen. Für einen lokalen Handwerksbetrieb zählt Sichtbarkeit mehr als Schutz der Texte. Entwurf: `projekt/seo/robots.txt`.
 
 Einordnung der Bots, weil die Namen oft verwechselt werden:
 
@@ -35,9 +35,9 @@ Einordnung der Bots, weil die Namen oft verwechselt werden:
 
 **Weitere Grundlagen.** `sitemap.xml` mit `lastmod`, Canonical auf jeder Seite, HTTPS mit Weiterleitung von http und www, eine einzige Domain (offene Frage: lovinoelektro.ch oder lovino-elektro.ch).
 
-**JSON-LD.** Ein `@graph` pro Seite mit festen `@id`: Organisation `#org` (Typ `Electrician`), Filiale `#filiale-niederrohrdorf`, Personen `#daniele-lovino` usw., Leistungen als `Service` mit `provider: #org` und `areaServed`. FAQ-Bereiche als `FAQPage`. Entwurf: `docs/seo/schema.jsonld`. Hinweis: Google zeigt seit 2023 FAQ-Snippets nur noch für Behörden- und Gesundheitsseiten und HowTo gar nicht mehr. Das Markup bleibt trotzdem nützlich für die maschinelle Lesbarkeit.
+**JSON-LD.** Ein `@graph` pro Seite mit festen `@id`: Organisation `#org` (Typ `Electrician`), Filiale `#filiale-niederrohrdorf`, Personen `#daniele-lovino` usw., Leistungen als `Service` mit `provider: #org` und `areaServed`. FAQ-Bereiche als `FAQPage`. Entwurf: `projekt/seo/schema.jsonld`. Hinweis: Google zeigt seit 2023 FAQ-Snippets nur noch für Behörden- und Gesundheitsseiten und HowTo gar nicht mehr. Das Markup bleibt trotzdem nützlich für die maschinelle Lesbarkeit.
 
-**llms.txt.** Datei mit den 12 wichtigsten Seiten, Entwurf `docs/seo/llms.txt`. Google wertet sie nicht aus, für KI-Agenten ist sie günstig zu pflegen.
+**llms.txt.** Datei mit den 12 wichtigsten Seiten, Entwurf `projekt/seo/llms.txt`. Google wertet sie nicht aus, für KI-Agenten ist sie günstig zu pflegen.
 
 **Performance.** Statisches HTML, Bilder als WebP/AVIF mit `width`/`height`, Schriften selbst gehostet mit `font-display: swap`. Ziel: LCP < 2,5 s, INP < 200 ms, CLS < 0,1, Lighthouse ≥ 95.
 
@@ -83,4 +83,4 @@ Die gelieferten Vorlagen (JSON-LD, llms.txt) sind auf den deutschen Markt zugesc
 
 Schwellenwerte und Pflichten (z. B. bewilligungspflichtige Ladeleistung) nicht aus deutschen Vorlagen übernehmen. Jede Aussage wird gegen die Schweizer Quelle geprüft, bevor sie auf die Seite kommt.
 
-Umgesetzte Vorlagen: `docs/seo/schema.jsonld` (Electrician, Filiale, Person, Service, WebPage, FAQPage, verknüpft per `@id`), `docs/seo/llms.txt` (12 Kernseiten + Optional), `docs/seo/robots.txt`.
+Umgesetzte Vorlagen: `projekt/seo/schema.jsonld` (Electrician, Filiale, Person, Service, WebPage, FAQPage, verknüpft per `@id`), `projekt/seo/llms.txt` (12 Kernseiten + Optional), `projekt/seo/robots.txt`.

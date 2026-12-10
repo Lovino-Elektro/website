@@ -1,5 +1,5 @@
 /* Lovino Elektro – site.css
-   Eine Datei für die ganze Seite. Tokens nach Style Guide v0.1 (docs/02-styleguide.md),
+   Eine Datei für die ganze Seite. Tokens nach Style Guide v0.1 (projekt/02-styleguide.md),
    semantische Namen nach shadcn-Muster (background, foreground, primary, muted, border, ring). */
 
 @font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/barlow-400.woff2") format("woff2"); }

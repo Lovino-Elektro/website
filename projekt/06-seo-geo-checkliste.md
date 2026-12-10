@@ -6,13 +6,13 @@ Stand: 10.12.2026 · Wird bei jeder Abnahme gegen die Seite geprüft. Status: �
 
 | Punkt | Status | Umsetzung bei Lovino |
 |---|---|---|
-| robots.txt: Search-/Retrieval-Crawler (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot) zugelassen | ✅ | `docs/seo/robots.txt`, alle Bots erlaubt |
+| robots.txt: Search-/Retrieval-Crawler (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot) zugelassen | ✅ | `projekt/seo/robots.txt`, alle Bots erlaubt |
 | sitemap.xml, Canonical, HTTPS, X-Robots-Tag | 🟡 | Teil von Phase 3 Bau; Domain-Entscheid offen |
 | SSR/SSG: Roh-HTML enthält den ganzen Inhalt | ✅ | rein statisches HTML, kein Client-Rendering |
 | Core Web Vitals (LCP < 2,5 s, INP < 200 ms, CLS < 0,1) | 🟡 | Ziel Lighthouse ≥ 95, Messung auf Staging |
-| Verknüpftes JSON-LD (@graph, @id) | ✅ | `docs/seo/schema.jsonld` |
+| Verknüpftes JSON-LD (@graph, @id) | ✅ | `projekt/seo/schema.jsonld` |
 | Kein Schema Drift | 🟡 | Regel: JSON-LD wird aus dem sichtbaren Text erzeugt, Prüfung bei Abnahme |
-| /llms.txt (UTF-8, 200, X-Robots-Tag: noindex) | ✅ | `docs/seo/llms.txt`, Header in Hoster-Konfiguration |
+| /llms.txt (UTF-8, 200, X-Robots-Tag: noindex) | ✅ | `projekt/seo/llms.txt`, Header in Hoster-Konfiguration |
 
 ## Phase 2: Struktur und Extrahierbarkeit
 
@@ -44,17 +44,17 @@ Stand: 10.12.2026 · Wird bei jeder Abnahme gegen die Seite geprüft. Status: �
 | Entitäten-Konsistenz (NAP) | 🟡 | Liste der Plattformen offen; Domain lovinoelektro.ch vs. lovino-elektro.ch klären |
 | Monitoring: 30–50 Prompts monatlich in ChatGPT, Perplexity, AI Overviews, Claude | ⬜ | Prompt-Liste nach Livegang, z. B. «Elektriker Störung Brugg», «Alarmanlage Windisch» |
 
-## Prüfung Mockup `site/` (10.12.2026)
+## Prüfung Mockup `docs/` (10.12.2026)
 
 | Punkt | Ergebnis | Nachweis |
 |---|---|---|
-| robots.txt mit allen Bots erlaubt, Sitemap-Verweis | ✅ | `site/robots.txt` [Code] |
-| sitemap.xml, Canonical | ✅ | `site/sitemap.xml`, `<link rel="canonical">` [Code]; HTTPS und X-Robots-Tag erst beim Hosting |
+| robots.txt mit allen Bots erlaubt, Sitemap-Verweis | ✅ | `docs/robots.txt` [Code] |
+| sitemap.xml, Canonical | ✅ | `docs/sitemap.xml`, `<link rel="canonical">` [Code]; HTTPS und X-Robots-Tag erst beim Hosting |
 | Roh-HTML enthält den ganzen Inhalt | ✅ | statisches HTML; JS steuert nur Dialog, Filter, Banner [Code] |
 | Gewicht als Vorstufe der Core Web Vitals | ✅ | Erstlast 205 KB gzip, 14 Anfragen, alle Bilder mit Grössenangabe [gemessen]; LCP/INP/CLS erst auf GitHub Pages messbar |
 | JSON-LD @graph mit @id | ✅ | Electrician, Filiale, 4 Personen, 3 Services, WebPage, FAQPage; JSON valide [gemessen] |
 | Kein Schema Drift | ✅ | 5 FAQ-Fragen und -Antworten wörtlich identisch mit dem sichtbaren Text (Skriptvergleich) [gemessen] |
-| llms.txt | ✅ | `site/llms.txt`; noindex-Header auf GitHub Pages nicht setzbar |
+| llms.txt | ✅ | `docs/llms.txt`; noindex-Header auf GitHub Pages nicht setzbar |
 | H1 → H2 → H3 | ✅ | axe heading-order 0 [gemessen] |
 | Answer-First 40–60 Wörter | 🟡 | Einleitung 46 Wörter [gemessen]. Auf Mobil stehen die drei Bereichsknöpfe zwischen H1 und Einleitung (Ziel «Leistungen sofort sichtbar»); die Knöpfe enthalten selbst Kurzantworten |
 | FAQ, Listen | ✅ | 5 FAQ, Leistungslisten pro Bereich [Code] |

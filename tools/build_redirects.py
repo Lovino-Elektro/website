@@ -1,4 +1,4 @@
-"""Erzeugt docs/redirects.csv: alte URL -> neue URL, mit Bereich-Zuordnung für die Referenzen."""
+"""Erzeugt projekt/redirects.csv: alte URL -> neue URL, mit Bereich-Zuordnung für die Referenzen."""
 import json, csv, sys
 inv = json.load(open(sys.argv[1]))
 new = {  # alter Slug: (neuer Slug, neuer Bereich)
