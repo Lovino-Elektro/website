@@ -9,8 +9,33 @@ Neue Website für die Lovino Elektro GmbH mit Fokus auf Service, Umbau und Alarm
 | `archive/` | Sicherung der alten Seite lovinoelektro.ch (Mirror, WP-API-Rohdaten, Original-Bilder, Screenshots) |
 | `content/` | Extrahierte Texte als Markdown, `inventory.json` mit allen Seiten, Projekten und Medien |
 | `docs/` | Analyse, Style Guide, Struktur, Migrationsplan, Weiterleitungen |
+| `site/` | **Mockup der neuen Seite** (freigegebene Variante V3): `index.html`, `assets/site.css`, `assets/site.js`, Schriften, Bilder, robots.txt, llms.txt, sitemap.xml. Kein Build-Schritt, direkt auf GitHub Pages lauffähig |
 | `prototype/` | Entscheidungsübersicht (`index.html`), drei Startseiten-Varianten (`v1`–`v3`), Design-Tokens |
-| `tools/` | Skripte für Extraktion und Redirect-Liste |
+| `tools/` | Skripte für Extraktion, Redirects, Bilder (`build_images.py`), Logo (`trace_logo.py`), Messung (`measure.js`), Prüfung (`audit.js`, `functest.js`), Screenshots (`shots.js`), gzip-Server (`serve-gzip.js`) |
+
+## Mockup ansehen
+
+```bash
+node tools/serve-gzip.js site 8080
+```
+
+Dann http://127.0.0.1:8080 öffnen. Prüfbericht: `docs/audit/ui-bibliotheken.md`.
+
+## Prüfungen ausführen
+
+axe-core muss lokal installiert sein (`npm i axe-core`), der Pfad zu `axe.min.js` geht als Variable `AXE` mit.
+
+```bash
+AXE=node_modules/axe-core/axe.min.js node tools/audit.js http://127.0.0.1:8080/index.html docs/audit/screens/site-final
+```
+
+```bash
+AXE=node_modules/axe-core/axe.min.js node tools/functest.js http://127.0.0.1:8080/index.html
+```
+
+```bash
+node tools/measure.js docs/audit/messwerte-site-gzip.json http://127.0.0.1:8080/index.html
+```
 
 ## Prototyp ansehen
 

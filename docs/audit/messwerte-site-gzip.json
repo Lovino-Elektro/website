@@ -1,0 +1,40 @@
+[
+  {
+    "url": "http://127.0.0.1:8791/index.html",
+    "loadMs": 575,
+    "initialRequests": 14,
+    "initialKB": 204,
+    "totalRequests": 15,
+    "totalKB": 226,
+    "failed": 0,
+    "hosts": 1,
+    "height": 9092,
+    "dom": 540,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 56,
+      "weight": "700",
+      "font": "Barlow Semi Condensed",
+      "text": "Elektriker für Service, Umbau und Alarm in der Region Brugg"
+    },
+    "fonts": [
+      "Barlow",
+      "Barlow Semi Condensed",
+      "Arial"
+    ],
+    "button": {
+      "text": "Zum Inhalt springen",
+      "h": 51,
+      "radius": "6px",
+      "bg": "rgb(29, 30, 32)",
+      "color": "rgb(255, 255, 255)",
+      "weight": "400",
+      "size": "17px"
+    },
+    "reducedMotionRules": 4,
+    "scripts": 2,
+    "motionSafe": 0
+  }
+]

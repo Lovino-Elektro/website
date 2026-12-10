@@ -43,3 +43,22 @@ Stand: 10.12.2026 · Wird bei jeder Abnahme gegen die Seite geprüft. Status: �
 | Earned Media, Brand Mentions | ⬜ | Gewerbevereine, Lieferanten, Lehrbetriebslisten, Lokalpresse |
 | Entitäten-Konsistenz (NAP) | 🟡 | Liste der Plattformen offen; Domain lovinoelektro.ch vs. lovino-elektro.ch klären |
 | Monitoring: 30–50 Prompts monatlich in ChatGPT, Perplexity, AI Overviews, Claude | ⬜ | Prompt-Liste nach Livegang, z. B. «Elektriker Störung Brugg», «Alarmanlage Windisch» |
+
+## Prüfung Mockup `site/` (10.12.2026)
+
+| Punkt | Ergebnis | Nachweis |
+|---|---|---|
+| robots.txt mit allen Bots erlaubt, Sitemap-Verweis | ✅ | `site/robots.txt` [Code] |
+| sitemap.xml, Canonical | ✅ | `site/sitemap.xml`, `<link rel="canonical">` [Code]; HTTPS und X-Robots-Tag erst beim Hosting |
+| Roh-HTML enthält den ganzen Inhalt | ✅ | statisches HTML; JS steuert nur Dialog, Filter, Banner [Code] |
+| Gewicht als Vorstufe der Core Web Vitals | ✅ | Erstlast 204 KB gzip, 14 Anfragen, alle Bilder mit Grössenangabe [gemessen]; LCP/INP/CLS erst auf GitHub Pages messbar |
+| JSON-LD @graph mit @id | ✅ | Electrician, Filiale, 4 Personen, 3 Services, WebPage, FAQPage; JSON valide [gemessen] |
+| Kein Schema Drift | ✅ | 5 FAQ-Fragen und -Antworten wörtlich identisch mit dem sichtbaren Text (Skriptvergleich) [gemessen] |
+| llms.txt | ✅ | `site/llms.txt`; noindex-Header auf GitHub Pages nicht setzbar |
+| H1 → H2 → H3 | ✅ | axe heading-order 0 [gemessen] |
+| Answer-First 40–60 Wörter | 🟡 | Einleitung 46 Wörter [gemessen]. Auf Mobil stehen die drei Bereichsknöpfe zwischen H1 und Einleitung (Ziel «Leistungen sofort sichtbar»); die Knöpfe enthalten selbst Kurzantworten |
+| FAQ, Listen | ✅ | 5 FAQ, Leistungslisten pro Bereich [Code] |
+| Externe Quelle | ✅ | NIV, SR 734.27 auf fedlex verlinkt [Code] |
+| Zahlen | 🟡 | Werte für Mitarbeitende, Fahrzeuge und Lernende fehlen |
+| NAP-Konsistenz | ✅ | Telefon, Adressen und E-Mail gleich in HTML, JSON-LD und llms.txt [gemessen] |
+| Themen-Cluster mit Unterseiten | ⬜ | Mockup ist die Startseite; Unterseiten nach Freigabe |

@@ -25,7 +25,13 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
     const p = await ctx.newPage(); await p.goto(url, { waitUntil: 'networkidle' });
     const stops = []; const seen = new Set();
     for (let i = 0; i < 200; i++) {
-      await p.keyboard.press('Tab'); await p.waitForTimeout(30);
+      await p.keyboard.press('Tab');
+      // sanftes Scrollen abwarten: Fokus im Bild und Scrollposition 150 ms stabil
+      for (let k = 0, last = -1; k < 20; k++) {
+        await p.waitForTimeout(150);
+        const st = await p.evaluate(() => { const b = document.activeElement.getBoundingClientRect(); return { y: scrollY, in: b.bottom > 0 && b.top < innerHeight }; });
+        if (st.in && st.y === last) break; last = st.y;
+      }
       const s = await p.evaluate(() => {
         const e = document.activeElement; if (!e || e === document.body) return null;
         const cs = getComputedStyle(e); const r = e.getBoundingClientRect();
@@ -33,7 +39,9 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
         let headerBottom = 0;
         for (const h of document.querySelectorAll('header,[data-sticky]')) { const hs = getComputedStyle(h); if (hs.position === 'fixed' || hs.position === 'sticky') { const hr = h.getBoundingClientRect(); if (hr.top <= 0 && !h.contains(e)) headerBottom = Math.max(headerBottom, hr.bottom); } }
         const inView = r.bottom > 0 && r.top < innerHeight && r.width > 0 && r.height > 0;
-        const obscured = r.top < headerBottom - 1;
+        const cx = Math.min(Math.max(r.left + r.width / 2, 0), innerWidth - 1), cy = Math.min(Math.max(r.top + Math.min(r.height / 2, 12), 0), innerHeight - 1);
+        const hit = document.elementFromPoint(cx, cy);
+        const obscured = r.top < headerBottom - 1 && !(hit && (e === hit || e.contains(hit)));
         return { key: (e.id || e.tagName) + ':' + (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 30) + '@' + Math.round(r.top + scrollY) + ',' + Math.round(r.left), ring, inView, obscured, w: Math.round(r.width), h: Math.round(r.height) };
       });
       if (!s) continue; if (seen.has(s.key)) break; seen.add(s.key); stops.push(s);
@@ -56,7 +64,7 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
     await ctx.close();
   }
   fs.writeFileSync(`${out}.json`, JSON.stringify(R, null, 2));
-  const sum = { axeNormal: R.axe.normal.length, axeReduced: R.axe.reduced.length, axeIds: [...new Set([...R.axe.normal, ...R.axe.reduced].map(v => `${v.id}(${v.n})`))], tabStops: R.keyboard.stops, noRing: R.keyboard.noRing.length, obscured: R.keyboard.obscured.length, overflowWidths: R.widths.filter(x => x.over > 0).map(x => x.w), smallTargets: R.widths.reduce((a, x) => Math.max(a, x.smallTargets), 0) };
+  const sum = { axeNormal: R.axe.normal.length, axeReduced: R.axe.reduced.length, axeIds: [...new Set([...R.axe.normal, ...R.axe.reduced].map(v => `${v.id}(${v.n})`))], tabStops: R.keyboard.stops, noRing: R.keyboard.noRing.length, notVisible: R.keyboard.notVisible.length, obscured: R.keyboard.obscured.length, overflowWidths: R.widths.filter(x => x.over > 0).map(x => x.w), smallTargets: R.widths.reduce((a, x) => Math.max(a, x.smallTargets), 0) };
   console.log(JSON.stringify(sum));
   await b.close();
 })();
