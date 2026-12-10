@@ -1,15 +1,15 @@
 [
   {
-    "url": "http://127.0.0.1:8791/index.html",
-    "loadMs": 558,
+    "url": "http://127.0.0.1:8790/index.html",
+    "loadMs": 562,
     "initialRequests": 14,
-    "initialKB": 204,
+    "initialKB": 267,
     "totalRequests": 15,
-    "totalKB": 226,
+    "totalKB": 290,
     "failed": 0,
     "hosts": 1,
-    "height": 9092,
-    "dom": 540,
+    "height": 9357,
+    "dom": 541,
     "canvas": 0,
     "video": 0,
     "iframes": 0,
@@ -33,7 +33,7 @@
       "weight": "400",
       "size": "17px"
     },
-    "reducedMotionRules": 4,
+    "reducedMotionRules": 5,
     "scripts": 2,
     "motionSafe": 0
   }

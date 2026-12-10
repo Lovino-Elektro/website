@@ -51,7 +51,7 @@ Stand: 10.12.2026 · Wird bei jeder Abnahme gegen die Seite geprüft. Status: �
 | robots.txt mit allen Bots erlaubt, Sitemap-Verweis | ✅ | `site/robots.txt` [Code] |
 | sitemap.xml, Canonical | ✅ | `site/sitemap.xml`, `<link rel="canonical">` [Code]; HTTPS und X-Robots-Tag erst beim Hosting |
 | Roh-HTML enthält den ganzen Inhalt | ✅ | statisches HTML; JS steuert nur Dialog, Filter, Banner [Code] |
-| Gewicht als Vorstufe der Core Web Vitals | ✅ | Erstlast 204 KB gzip, 14 Anfragen, alle Bilder mit Grössenangabe [gemessen]; LCP/INP/CLS erst auf GitHub Pages messbar |
+| Gewicht als Vorstufe der Core Web Vitals | ✅ | Erstlast 205 KB gzip, 14 Anfragen, alle Bilder mit Grössenangabe [gemessen]; LCP/INP/CLS erst auf GitHub Pages messbar |
 | JSON-LD @graph mit @id | ✅ | Electrician, Filiale, 4 Personen, 3 Services, WebPage, FAQPage; JSON valide [gemessen] |
 | Kein Schema Drift | ✅ | 5 FAQ-Fragen und -Antworten wörtlich identisch mit dem sichtbaren Text (Skriptvergleich) [gemessen] |
 | llms.txt | ✅ | `site/llms.txt`; noindex-Header auf GitHub Pages nicht setzbar |

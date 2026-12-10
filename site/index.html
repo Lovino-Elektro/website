@@ -11,6 +11,7 @@
 <meta property="og:description" content="Familienbetrieb seit 1988. Störung, Umbau oder Sicherheit: Anfrage in zwei Klicks.">
 <meta property="og:url" content="https://lovinoelektro.ch/">
 <meta property="og:locale" content="de_CH">
+<meta property="og:image" content="https://lovinoelektro.ch/assets/img/servicewagen-1140.webp">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-semi-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,13 +22,14 @@
 "address":{"@type":"PostalAddress","streetAddress":"Dohlenzelgstrasse 11","postalCode":"5210","addressLocality":"Windisch","addressRegion":"AG","addressCountry":"CH"},
 "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:15","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"13:00","closes":"18:00"}],
 "areaServed":["Windisch","Brugg","Hausen","Gebenstorf","Turgi","Baden","Niederrohrdorf","Oberrohrdorf","Mellingen"],
-"founder":{"@id":"https://lovinoelektro.ch/#simone-lovino"},"employee":[{"@id":"https://lovinoelektro.ch/#daniele-lovino"},{"@id":"https://lovinoelektro.ch/#daniel-frei"},{"@id":"https://lovinoelektro.ch/#patrizio-menini"}],
+"founder":{"@id":"https://lovinoelektro.ch/#simone-lovino"},"employee":[{"@id":"https://lovinoelektro.ch/#daniele-lovino"},{"@id":"https://lovinoelektro.ch/#christine-lovino"},{"@id":"https://lovinoelektro.ch/#daniel-frei"},{"@id":"https://lovinoelektro.ch/#patrizio-menini"}],
 "department":{"@id":"https://lovinoelektro.ch/#filiale-niederrohrdorf"},
 "makesOffer":[{"@type":"Offer","itemOffered":{"@id":"https://lovinoelektro.ch/#service"}},{"@type":"Offer","itemOffered":{"@id":"https://lovinoelektro.ch/#umbau"}},{"@type":"Offer","itemOffered":{"@id":"https://lovinoelektro.ch/#alarm"}}],
 "sameAs":["https://www.houzy.ch/handwerker?partnerId=60374000010305773"]},
 {"@type":"Electrician","@id":"https://lovinoelektro.ch/#filiale-niederrohrdorf","name":"Lovino Elektro GmbH, Filiale Niederrohrdorf","parentOrganization":{"@id":"https://lovinoelektro.ch/#org"},"telephone":"+41 56 450 27 27","address":{"@type":"PostalAddress","streetAddress":"Heitersbergstrasse 14","postalCode":"5443","addressLocality":"Niederrohrdorf","addressRegion":"AG","addressCountry":"CH"}},
 {"@type":"Person","@id":"https://lovinoelektro.ch/#daniele-lovino","name":"Daniele Lovino","jobTitle":"Geschäftsführer","worksFor":{"@id":"https://lovinoelektro.ch/#org"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Eidg. dipl. Elektroinstallateur"},{"@type":"EducationalOccupationalCredential","name":"Sicherheitsberater EFA"},{"@type":"EducationalOccupationalCredential","name":"Projektleiter EFA"}]},
 {"@type":"Person","@id":"https://lovinoelektro.ch/#simone-lovino","name":"Simone Lovino","jobTitle":"Gründer und Inhaber","worksFor":{"@id":"https://lovinoelektro.ch/#org"}},
+{"@type":"Person","@id":"https://lovinoelektro.ch/#christine-lovino","name":"Christine Lovino","jobTitle":"Inhaberin, Backoffice","worksFor":{"@id":"https://lovinoelektro.ch/#org"}},
 {"@type":"Person","@id":"https://lovinoelektro.ch/#daniel-frei","name":"Daniel Frei","jobTitle":"Servicemonteur, Elektroprojektleiter Installation und Sicherheit","worksFor":{"@id":"https://lovinoelektro.ch/#org"}},
 {"@type":"Person","@id":"https://lovinoelektro.ch/#patrizio-menini","name":"Patrizio Menini","jobTitle":"Servicemonteur Umbau","worksFor":{"@id":"https://lovinoelektro.ch/#org"}},
 {"@type":"Service","@id":"https://lovinoelektro.ch/#service","name":"Elektro-Service und Störungsbehebung","provider":{"@id":"https://lovinoelektro.ch/#org"},"areaServed":"Region Brugg, Baden und Rohrdorferberg"},
@@ -63,7 +65,7 @@
 
 <header class="site-header">
   <div class="container in">
-    <a class="brand" href="#main" aria-label="Lovino Elektro, zum Seitenanfang"><img src="assets/img/logo.svg" alt="Lovino Elektro" width="128" height="61"><span>seit 1988</span></a>
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="Lovino Elektro" width="128" height="61"><span>seit 1988</span></a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
       <ul><li><a href="#service">Service</a></li><li><a href="#umbau">Umbau</a></li><li><a href="#alarm">Alarm</a></li><li><a href="#referenzen">Referenzen</a></li><li><a href="#team">Team</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
     </nav>
@@ -74,7 +76,7 @@
 </header>
 
 <main id="main" tabindex="-1">
-<section class="hero" aria-labelledby="h1">
+<section class="hero" id="start" aria-labelledby="h1">
   <div class="container in">
     <div class="hero-text">
       <p class="eyebrow">Familienbetrieb in Windisch und Niederrohrdorf</p>
@@ -109,7 +111,7 @@
     <li><span><b>Eidg. dipl.</b>Elektroinstallateur</span></li>
     <li><span><b>Sicherheitsberater EFA</b>im Haus</span></li>
     <li><span><b>Lehrbetrieb</b>Elektroinstallateur/in EFZ</span></li>
-    <li><span><b>Houzy-Partner</b>geprüfter Handwerksbetrieb</span></li>
+    <li><span><b>Houzy</b>Partnerbetrieb</span></li>
   </ul></div>
 </section>
 
@@ -119,7 +121,7 @@
       <p class="eyebrow">Bereich Service</p>
       <h2 id="h-service">Service</h2>
       <h3>Wenn etwas ausfällt, kommen wir mit dem Servicefahrzeug vorbei</h3>
-      <p>Unsere Servicemonteure sind mit ausgerüsteten Fahrzeugen in der Region unterwegs. Die meisten Störungen beheben sie beim ersten Besuch.</p>
+      <p>Unsere Servicemonteure sind mit ausgerüsteten Fahrzeugen in der Region unterwegs.</p>
       <ul class="checks">
         <li><b>Störungsbehebung</b><span>Sicherung fällt, Steckdose ohne Strom, Gerät ohne Funktion</span></li>
         <li><b>Reparaturen und Kleinaufträge</b><span>Schalter, Steckdosen, Leuchten, Zuleitungen</span></li>
@@ -192,7 +194,7 @@
     <h2 id="h-video">So arbeitet das Lovino-Team</h2>
     <div class="stage" id="stage">
       <img src="assets/img/planung-1140.webp" srcset="assets/img/planung-640.webp 640w, assets/img/planung-1140.webp 1140w" sizes="(max-width: 1200px) 92vw, 1140px" alt="Zwei Mitarbeiter von Lovino Elektro besprechen einen Elektroplan" width="1140" height="400" loading="lazy">
-      <button class="play" type="button" data-video=""><i><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></i>Video abspielen<small>Das Video wird erst nach dem Klick geladen.</small></button>
+      <button class="play" type="button" data-video=""><i><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></i>Video abspielen<small aria-live="polite">Das Video wird erst nach dem Klick geladen.</small></button>
     </div>
   </div>
 </section>
@@ -310,13 +312,13 @@
     <div><h2>Niederrohrdorf</h2><p>Heitersbergstrasse 14<br>5443 Niederrohrdorf</p></div>
     <div><h2>Seite</h2><ul><li><a href="#service">Service</a></li><li><a href="#umbau">Umbau</a></li><li><a href="#alarm">Alarm</a></li><li><a href="#karriere">Karriere</a></li></ul></div>
   </div>
-  <div class="container"><div class="legal"><span>© 2026 Lovino Elektro GmbH · <a href="mailto:info@lovino-elektro.ch">info@lovino-elektro.ch</a></span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <button class="linkbtn" type="button" id="cookie-open">Cookie-Einstellungen</button></span></div></div>
+  <div class="container"><div class="legal"><span>© 2026 Lovino Elektro GmbH · <a href="mailto:info@lovino-elektro.ch">info@lovino-elektro.ch</a></span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <button class="linkbtn" type="button" id="cookie-open" data-cookie-open>Cookie-Einstellungen</button></span></div></div>
 </footer>
 
-<div class="mbar" aria-label="Schnellkontakt">
+<nav class="mbar" aria-label="Schnellkontakt">
   <a class="btn btn-outline" href="tel:+41564502727"><svg aria-hidden="true"><use href="#i-phone"/></svg>Anrufen</a>
   <button class="btn btn-primary" type="button" data-req="">Anfrage</button>
-</div>
+</nav>
 
 <dialog class="req" id="req" aria-labelledby="req-title">
   <div class="req-head">
@@ -340,8 +342,8 @@
     <p class="hint">Beim Senden öffnet sich Ihr E-Mail-Programm mit dem fertigen Text an info@lovino-elektro.ch. Fotos können Sie dort anhängen.</p>
     <div class="actions"><button class="btn btn-primary" type="submit" id="req-send"><span class="spinner" aria-hidden="true"></span>Anfrage senden</button><a href="tel:+41564502727">Lieber anrufen: 056 450 27 27</a></div>
   </form>
-  <div class="done" id="req-done" hidden tabindex="-1">
-    <h3>Ihr E-Mail-Programm wurde geöffnet</h3>
+  <div class="done" id="req-done" hidden>
+    <h3 id="done-title" tabindex="-1">Ihr E-Mail-Programm wurde geöffnet</h3>
     <p>Bitte senden Sie die vorbereitete E-Mail ab. Hat sich kein Programm geöffnet, schreiben Sie an <a href="mailto:info@lovino-elektro.ch">info@lovino-elektro.ch</a> oder rufen Sie an: <a href="tel:+41564502727">056 450 27 27</a>.</p>
     <button class="btn btn-outline" type="button" id="req-again">Schliessen</button>
   </div>
@@ -350,7 +352,7 @@
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <h2 id="cookie-title">Cookies für Werbemessung</h2>
   <p>Mit Ihrer Zustimmung setzen wir Cookies von Google Ads, um zu messen, ob unsere Anzeigen zu Anfragen führen. Ohne Zustimmung lädt die Seite keine Inhalte von Google. <a href="datenschutz.html">Datenschutz</a></p>
-  <div class="row"><button class="btn btn-outline" type="button" data-consent="denied">Ablehnen</button><button class="btn btn-primary" type="button" data-consent="granted">Akzeptieren</button></div>
+  <div class="row"><button class="btn btn-primary" type="button" data-consent="denied">Ablehnen</button><button class="btn btn-primary" type="button" data-consent="granted">Akzeptieren</button></div>
 </section>
 
 <script src="assets/site.js" defer></script>

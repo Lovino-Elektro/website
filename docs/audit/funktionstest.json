@@ -13,10 +13,20 @@
   "f-msg"
  ],
  "axeErrors": [],
+ "summaryHiddenAfterFix": true,
+ "dialogOpenAfterDrag": true,
+ "busyLabel": "E-Mail wird vorbereitet …",
+ "doubleEnter": {
+  "submits": 2,
+  "versendet": 1
+ },
+ "focusOnDoneTitle": "done-title",
  "doneShown": true,
  "inputsKept": "Test Person",
  "dialogClosed": true,
  "focusReturned": "svc",
+ "formResetAfterSuccess": true,
+ "teamPrevDisabledAtStart": true,
  "filterAlarm": {
   "count": "2 Projekte",
   "visible": 2,
@@ -32,6 +42,7 @@
   "expanded": "true",
   "visible": true
  },
+ "menuFocusFirstLink": "#service",
  "menuEsc": "false",
  "mbarVisible": true,
  "errors": [

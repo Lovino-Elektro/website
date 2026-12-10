@@ -22,14 +22,30 @@ const url = process.argv[2]; const axeSrc = fs.readFileSync(process.env.AXE, 'ut
   R.summaryShown = await p.isVisible('#sum'); R.summaryItems = await p.$$eval('#sum-list li', l => l.length);
   R.invalidFields = await p.$$eval('[aria-invalid=true]', l => l.map(e => e.id));
   R.axeErrors = await p.evaluate(async () => (await axe.run(document.getElementById('req'), { runOnly: ['wcag2a', 'wcag2aa'] })).violations.map(v => v.id));
-  // gültig ausfüllen, mailto abfangen
+  // Zusammenfassung verschwindet, sobald alle Fehler korrigiert sind
+  await p.fill('#f-name', 'Te'); await p.fill('#f-tel', '056 000 00 00'); await p.fill('#f-msg', 'Test Anliegen');
+  R.summaryHiddenAfterFix = !(await p.isVisible('#sum'));
+  // Markieren mit Loslassen ausserhalb schliesst den Dialog nicht
+  const ta = await p.$eval('#f-msg', e => { const r = e.getBoundingClientRect(); return { x: r.left + 20, y: r.top + 10 }; });
+  await p.mouse.move(ta.x, ta.y); await p.mouse.down(); await p.mouse.move(5, 5); await p.mouse.up();
+  R.dialogOpenAfterDrag = await p.evaluate(() => document.getElementById('req').open);
+  // Doppeltes Enter löst nur einen Versand aus
+  // Zählung in der Capture-Phase, also vor dem Handler der Seite: Versand nur, wenn der Knopf noch nicht busy ist
+  await p.evaluate(() => { window.__submits = 0; window.__sent = 0; document.addEventListener('submit', () => { window.__submits++; if (document.getElementById('req-send').getAttribute('aria-busy') !== 'true') window.__sent++; }, true); });
   await p.fill('#f-name', 'Test Person'); await p.fill('#f-tel', '056 000 00 00'); await p.fill('#f-msg', 'Alarmanlage für Einfamilienhaus');
-  await p.click('#req-send');
+  await p.focus('#f-name'); await p.keyboard.press('Enter'); await p.keyboard.press('Enter');
+  R.busyLabel = await p.textContent('#req-send');
   await p.waitForTimeout(900);
+  R.doubleEnter = await p.evaluate(() => ({ submits: window.__submits, versendet: window.__sent }));
+  R.focusOnDoneTitle = await p.evaluate(() => document.activeElement.id);
   R.doneShown = await p.isVisible('#req-done');
   R.inputsKept = await p.inputValue('#f-name');
   await p.click('#req-again'); R.dialogClosed = !(await p.evaluate(() => document.getElementById('req').open));
   R.focusReturned = await p.evaluate(() => document.activeElement.className);
+  await p.click('.svc[data-req="Service"]'); await p.waitForTimeout(300);
+  R.formResetAfterSuccess = (await p.inputValue('#f-name')) === '';
+  await p.keyboard.press('Escape');
+  R.teamPrevDisabledAtStart = await p.$eval('#prev', e => e.disabled);
   // Filter
   await p.click('.filters [data-f="alarm"]');
   R.filterAlarm = { count: await p.textContent('#count'), visible: await p.$$eval('#mosaic li:not([hidden])', l => l.length), pressed: await p.getAttribute('.filters [data-f="alarm"]', 'aria-pressed') };
@@ -44,6 +60,7 @@ const url = process.argv[2]; const axeSrc = fs.readFileSync(process.env.AXE, 'ut
   // Mobilmenü
   const m = await b.newPage({ viewport: { width: 390, height: 844 } }); await m.goto(url);
   await m.click('.menu-btn'); R.mobileMenu = { expanded: await m.getAttribute('.menu-btn', 'aria-expanded'), visible: await m.isVisible('#nav a[href="#alarm"]') };
+  R.menuFocusFirstLink = await m.evaluate(() => document.activeElement.getAttribute('href'));
   await m.keyboard.press('Escape'); R.menuEsc = await m.getAttribute('.menu-btn', 'aria-expanded');
   R.mbarVisible = await m.isVisible('.mbar');
   R.errors = errors; console.log(JSON.stringify(R, null, 1)); await b.close();

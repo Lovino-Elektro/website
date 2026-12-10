@@ -62,18 +62,19 @@ Mockup in `site/` (eine HTML-Datei, `assets/site.css`, `assets/site.js`, kein Bu
 | 8 | Team als Wischkarten (scroll-snap) mit Vor/Zurück-Knöpfen, einmal auf der Seite | UI UX Pro Max Regel 103 (Alternative zum Ziehen) | [gemessen] Knopf scrollt die Liste |
 | 9 | Video-Bühne mit Standbild, lädt erst nach Klick; bis zur Lieferung eines Videos Hinweis «Das Video folgt in Kürze.» | UI UX Pro Max Regel 96 | [gemessen] 0 Videoanfragen beim Laden |
 | 10 | Bewegung nur beim Laden (Hero-Text) und als Rückmeldung (Hover, Dialog, Spinner), alles in `prefers-reduced-motion: no-preference` | Vorgabe Brief, UI UX Pro Max Regeln 7, 9, 99 | [gemessen] axe mit reduzierter Bewegung: 0 |
-| 11 | Erstlast unter 250 KB: Logo als SVG statt PNG (268 KB → 7 KB gzip), Schriften lokal als Latin-1-Teilmengen (3 × 18 KB), WebP mit srcset, Lazy Loading | Vorgabe Brief | [gemessen] 204 KB gzip |
+| 11 | Erstlast unter 250 KB: Logo als SVG statt PNG (268 KB → 7 KB gzip), Schriften lokal als Latin-1-Teilmengen (3 × 18 KB), WebP mit srcset, Lazy Loading | Vorgabe Brief | [gemessen] 205 KB gzip |
 | 12 | Logo neu als SVG aus dem Original vektorisiert, ohne «30 Jahre»-Siegel; daneben «seit 1988» | Auftrag | [gemessen] Sichtprüfung |
 | 13 | Cookie-Banner: Google Ads (AW-311068879) lädt erst nach «Akzeptieren»; «Ablehnen» gleich gross; «Cookie-Einstellungen» im Footer; Conversion auf Anruf und Formular nur mit Zustimmung | Auftrag, Entscheid Ads mit Konversion | [gemessen] 0 Google-Anfragen vor und nach Ablehnen, 1 nach Akzeptieren |
-| 14 | Aktiver Abschnitt in der Navigation (`aria-current`) | UI UX Pro Max Regel 3 | [Code] |
+| 14 | Aktiver Abschnitt in der Navigation (`aria-current="location"`) | UI UX Pro Max Regel 3 | [Code] |
+| 15 | Impressum und Datenschutzerklärung (Entwurf nach DSG, Google Ads mit Einwilligung) als eigene Seiten | Unabhängige Prüfung, Befund 1 | [gemessen] axe 0 |
 
 ### Messwerte nachher
 
 | Seite | Höhe px | DOM | Anfragen erstes / gesamt | KB erstes / gesamt | Canvas / Video | H1 | Schriften | Knopf (Höhe, Radius, Grösse) | Regeln reduz. Bewegung |
 |---|---|---|---|---|---|---|---|---|---|
 | Lovino V3 (vorher) | 8 961 | 458 | 19 / 30 | 977 / 1 968 | 0 / 0 | 84 px, 700 | Barlow Semi Condensed, Barlow | 51, 4px, 17px | 1 |
-| **Lovino Mockup (nachher), gzip** | 9 092 | 540 | 14 / 15 | **204 / 226** | 0 / 0 | 56 px, 700 | Barlow Semi Condensed, Barlow (lokal) | 48, 6px, 17px | 4 |
-| Lovino Mockup, ungezippt | 9 092 | 540 | 14 / 15 | 262 / 285 | 0 / 0 | 56 px, 700 | wie oben | wie oben | 4 |
+| **Lovino Mockup (nachher), gzip** | 9 357 | 541 | 14 / 15 | **205 / 228** | 0 / 0 | 56 px, 700 | Barlow Semi Condensed, Barlow (lokal) | 48, 6px, 17px | 5 |
+| Lovino Mockup, ungezippt | 9 357 | 541 | 14 / 15 | 267 / 290 | 0 / 0 | 56 px, 700 | wie oben | wie oben | 5 |
 
 Alle Werte [gemessen], `tools/measure.js`, Rohdaten `docs/audit/messwerte-site-gzip.json`. GitHub Pages liefert HTML, CSS, JS und SVG gzip-komprimiert aus; `tools/serve-gzip.js` bildet das lokal nach. Chrome lädt Lazy-Bilder bereits rund 1250 px vor dem Sichtbereich, deshalb zählen zwei Kapitelfotos zur Erstlast. Der Wert «Knopf» der Messung erfasst den Skip-Link (51 px); die Aktionsknöpfe sind 48 px hoch.
 
@@ -84,12 +85,42 @@ Alle Werte [gemessen], `tools/measure.js`, Rohdaten `docs/audit/messwerte-site-g
 | axe (WCAG 2.2 AA + Best Practice) | 2 Verstösse | **0** |
 | axe mit reduzierter Bewegung | 2 Verstösse | **0** |
 | axe im offenen Dialog, leer und mit Fehlern | – | **0** |
-| Tastatur: Halte / ohne Fokusrahmen / nicht sichtbar / verdeckt | 41 / 0 / – / 1 | **61 / 0 / 0 / 0** |
+| Tastatur 1440 px: Halte / ohne Fokusrahmen / nicht sichtbar / verdeckt | 41 / 0 / – / 1 | **60 / 0 / 0 / 0** |
+| Tastatur 390 px, mit Cookie-Banner | – | **50 / 0 / 0 / 0** |
+| Impressum, Datenschutz: axe, Tastatur, Breiten | – | **0 Befunde** |
 | 11 Breiten 320–1920 px, Überlauf | bei 320 px | **keiner** |
 | Ziele unter 24 px | 1 | **0** |
 | Konsolenfehler | – | 0 (ausser dem im Proxy blockierten Google-Tag nach «Akzeptieren», erwartet) |
 
 Korrekturen während der Prüfung: Überlauf durch die schräge orange Fläche (`overflow-x: clip` am Hero), Überlauf der Faktenleiste bei 320 px, Footer-Links unter 24 px, verzerrtes Porträt, Kacheln auf Mobil unter dem Falz, Fehlertexte dauerhaft per `aria-describedby` verknüpft (jetzt nur bei Fehler). Das Audit-Skript wartet jetzt das sanfte Scrollen ab und prüft Verdeckung per `elementFromPoint`.
+
+### Unabhängige Prüfung
+
+Ein zweiter Agent hat Code und Seite ohne Kenntnis meiner Ergebnisse geprüft (27 Befunde). Umgesetzt und mit `tools/functest.js` oder `tools/audit.js` nachgemessen [gemessen], sonst [Code]:
+
+| Befund | Massnahme |
+|---|---|
+| Impressum und Datenschutz fehlen (404) | Beide Seiten angelegt, in der Sitemap; Datenschutz als Entwurf markiert [gemessen] |
+| Doppelversand per zweimal Enter | Sperre während des Sendens: 2 Absendungen, 1 Versand [gemessen] |
+| Fokus unter mobiler Leiste und Cookie-Banner | scroll-padding unten nach Höhe von Leiste und Banner, Platz am Seitenende; Tastaturtest jetzt auch bei 390 px mit Banner: 0 verdeckt [gemessen] |
+| Mobilmenü: Fokus springt am Menü vorbei, bleibt offen | Fokus auf den ersten Link, Schliessen bei Klick daneben und ab 1081 px [gemessen] |
+| Fehlerzusammenfassung bleibt nach Korrektur | Verschwindet, sobald kein Feld mehr fehlerhaft ist, und beim Öffnen [gemessen] |
+| Dialog schliesst beim Markieren mit Loslassen ausserhalb | Schliessen nur, wenn Drücken und Loslassen auf dem Hintergrund [gemessen] |
+| Ladezustand nur visuell | Knopftext «E-Mail wird vorbereitet …», Fokus auf die Überschrift der Erfolgsmeldung [gemessen] |
+| Neue Anfrage nach Erfolg enthält alte Werte | Formular wird nach Erfolg beim nächsten Öffnen geleert [gemessen] |
+| Ablehnen schwächer gestaltet als Akzeptieren | Beide Knöpfe gleicher Stil und gleiche Breite [Code] |
+| Widerruf lässt Google-Cookies stehen; Zustimmung hängt an localStorage | `_gcl`, `_ga`, `_gid` werden gelöscht; Zustimmung zusätzlich im Speicher der Seite [Code] |
+| Übergänge ausserhalb von reduced-motion | Alle `transition` und Hover-Transformationen in `no-preference` verschoben [Code] |
+| Bildunterschriften im Mosaik an hellen Stellen 2,3:1 | Verlauf ab 30 % mit 82–92 % Deckung [Code] |
+| `aria-label` auf `div`, Logo-Link mit abweichendem Namen | Leiste als `nav`, Logo-Link ohne `aria-label`, Ziel Startseite [gemessen] axe 0 |
+| Telefon zwischen 721 und 1080 px nicht sichtbar | Mobile Leiste bis 1080 px [Code] |
+| Team-Pfeile an den Enden aktiv | `disabled` am Anfang und Ende [gemessen] |
+| Videohinweis ohne Ansage | `aria-live` am Hinweis [Code] |
+| Schema: Christine Lovino fehlt, kein og:image | Person ergänzt, og:image gesetzt [Code] |
+| Unbelegte Aussagen | «Die meisten Störungen beim ersten Besuch» entfernt; Houzy nur als «Partnerbetrieb» [Code] |
+| Header leicht durchscheinend | Deckend weiss [Code] |
+
+Nicht umgesetzt: Domain-Unterschied lovinoelektro.ch (Website) und lovino-elektro.ch (E-Mail) ist so vorgegeben; «ein bis zwei Lernende» stammt von der alten Seite und ist beim Kunden zu bestätigen; Conversion-Labels fehlen weiterhin (siehe Offen).
 
 Screenshots: `docs/audit/screens/site-desktop-start.jpg`, `site-desktop-ganz.jpg`, `site-mobil-start.jpg`, `site-mobil-ganz.jpg`.
 
@@ -102,7 +133,7 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 | Nr. | Bereich | Regel | Schwere | Ergebnis | Nachweis | Beleg |
 |---|---|---|---|---|---|---|
 | 1 | Navigation | Smooth Scroll | High | erfüllt | [Code] | scroll-behavior: smooth, nur bei no-preference |
-| 2 | Navigation | Sticky Navigation | Medium | erfüllt | [gemessen] | scroll-padding-top = Headerhöhe + 16 px; 0 verdeckte Fokus-Halte |
+| 2 | Navigation | Sticky Navigation | Medium | erfüllt | [gemessen] | scroll-padding oben (Header) und unten (mobile Leiste, Cookie-Banner); 0 verdeckte Fokus-Halte bei 1440 und 390 px |
 | 3 | Navigation | Active State | Medium | erfüllt | [Code] | aria-current per IntersectionObserver, Unterstrich in Markenfarbe |
 | 5 | Navigation | Deep Linking | Medium | teilweise | [Code] | Abschnitte per Anker verlinkbar; Dialog ohne eigene URL |
 | 6 | Navigation | Breadcrumbs | Low | n. a. | [Code] | One-Pager ohne Ebenen |
@@ -121,7 +152,7 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 | 19 | Layout | Content Jumping | High | erfüllt | [Code] | width/height an allen Bildern, Schriften mit swap und Preload |
 | 20 | Layout | Viewport Units | Medium | erfüllt | [Code] | Dialog max-height 100dvh − 24 px |
 | 21 | Layout | Container Width | Medium | erfüllt | [Code] | Fliesstext max. 66ch |
-| 28 | Interaction | Focus States | High | erfüllt | [gemessen] | 61 Halte, alle mit Fokusrahmen, auch im Dialog |
+| 28 | Interaction | Focus States | High | erfüllt | [gemessen] | 60 (1440 px) und 50 (390 px) Halte, alle mit Fokusrahmen, auch im Dialog |
 | 29 | Interaction | Hover States | Medium | erfüllt | [Code] | cursor: pointer und Farbwechsel |
 | 30 | Interaction | Active States | Medium | erfüllt | [Code] | :active-Zustand an Knöpfen |
 | 31 | Interaction | Disabled States | Medium | n. a. | [Code] | Keine deaktivierten Steuerelemente |
@@ -145,7 +176,7 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 | 49 | Performance | Caching | Medium | offen | [Code] | GitHub Pages setzt Cache-Header selbst (10 min) |
 | 50 | Performance | Font Loading | Medium | erfüllt | [Code] | font-display: swap, zwei Schnitte vorgeladen |
 | 51 | Performance | Third Party Scripts | Medium | erfüllt | [gemessen] | site.js mit defer; Google erst nach Zustimmung |
-| 52 | Performance | Bundle Size | Medium | erfüllt | [gemessen] | Erstlast 204 KB gzip, gesamt 226 KB |
+| 52 | Performance | Bundle Size | Medium | erfüllt | [gemessen] | Erstlast 205 KB gzip, gesamt 228 KB |
 | 53 | Performance | Render Blocking | Medium | erfüllt | [Code] | Ein CSS mit 6 KB gzip, kein Inline-Bedarf |
 | 54 | Forms | Input Labels | High | erfüllt | [Code] | Label sichtbar über jedem Feld |
 | 55 | Forms | Error Placement | High | erfüllt | [gemessen] | Fehler unter dem Feld, aria-describedby nur bei Fehler |
@@ -190,7 +221,7 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 | 97 | Sustainability | Asset Weight | Medium | erfüllt | [Code] | Keine 3D-Modelle; Bilder komprimiert |
 | 98 | AI Interaction | Feedback Loop | Low | n. a. | [Code] | Keine KI-Inhalte |
 | 99 | Accessibility | Motion Sensitivity | High | erfüllt | [gemessen] | Endzustand sofort sichtbar bei reduce |
-| 100 | Accessibility | Focus Not Obscured (Minimum) | High | erfüllt | [gemessen] | 0 verdeckte Halte bei 1440 px |
+| 100 | Accessibility | Focus Not Obscured (Minimum) | High | erfüllt | [gemessen] | 0 verdeckte Halte bei 1440 und 390 px, Banner sichtbar |
 | 101 | Accessibility | Focus Not Obscured (Enhanced) | Medium | erfüllt | [gemessen] | Ganzes Element sichtbar (elementFromPoint geprüft) |
 | 102 | Accessibility | Focus Appearance | Medium | erfüllt | [Code] | Fokusrahmen 3 px, Kontrast über 3:1 |
 | 103 | Accessibility | Dragging Movements | High | erfüllt | [gemessen] | Team-Liste mit Vor/Zurück-Knöpfen |
@@ -257,8 +288,9 @@ Geprüft: 131 Regeln (Plattform Web und All). Ergebnis: 96 erfüllt, 3 teilweise
 |---|---|---|
 | Conversion-Labels für Anruf und Formular | Lovino / Google-Ads-Konto | In `site/assets/site.js` bei `CONV` eintragen |
 | Google Ads mit Banner vs. cookielose Statistik | Lovino | Banner ist gebaut; cookielose Statistik ist damit nicht nötig, aber möglich |
-| Impressum und Datenschutzerklärung (revDSG, Google Ads) | Lovino, Text durch Claude | Links im Footer zeigen noch ins Leere |
-| UID aus dem Handelsregister | Claude | Für Impressum und JSON-LD (`vatID`/`taxID`) |
+| Datenschutzerklärung rechtlich prüfen | Lovino | Entwurf liegt in `site/datenschutz.html` |
+| Anzahl Lernende bestätigen («ein bis zwei») | Lovino | Text Karriere |
+| UID aus dem Handelsregister | Claude | Platzhalter im Impressum, danach JSON-LD (`taxID`) |
 | Video | Lovino | Datei liefern, dann `data-video` setzen |
 | Zahlen (Mitarbeitende, Fahrzeuge, ausgebildete Lernende) | Lovino | Faktenleiste ergänzen |
 | Formspree oder bei mailto bleiben | Lovino | mailto braucht ein Mailprogramm auf dem Gerät |

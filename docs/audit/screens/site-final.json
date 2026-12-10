@@ -5,10 +5,18 @@
     "reduced": []
   },
   "keyboard": {
-    "stops": 61,
-    "noRing": [],
-    "notVisible": [],
-    "obscured": []
+    "390": {
+      "stops": 50,
+      "noRing": [],
+      "notVisible": [],
+      "obscured": []
+    },
+    "1440": {
+      "stops": 60,
+      "noRing": [],
+      "notVisible": [],
+      "obscured": []
+    }
   },
   "widths": [
     {

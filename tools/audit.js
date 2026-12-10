@@ -19,12 +19,13 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
   R.axe.normal = await axeRun('no-preference');
   R.axe.reduced = await axeRun('reduce');
 
-  // Tastatur
-  {
-    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
+  // Tastatur: Desktop und Mobil, Cookie-Banner sichtbar wie beim ersten Besuch
+  R.keyboard = {};
+  for (const [vname, vp] of [['1440', { width: 1440, height: 900 }], ['390', { width: 390, height: 844 }]]) {
+    const ctx = await b.newContext({ viewport: vp });
     const p = await ctx.newPage(); await p.goto(url, { waitUntil: 'networkidle' });
     const stops = []; const seen = new Set();
-    for (let i = 0; i < 200; i++) {
+    for (let i = 0; i < 250; i++) {
       await p.keyboard.press('Tab');
       // sanftes Scrollen abwarten: Fokus im Bild und Scrollposition 150 ms stabil
       for (let k = 0, last = -1; k < 20; k++) {
@@ -36,17 +37,28 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
         const e = document.activeElement; if (!e || e === document.body) return null;
         const cs = getComputedStyle(e); const r = e.getBoundingClientRect();
         const ring = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || (cs.boxShadow && cs.boxShadow !== 'none');
-        let headerBottom = 0;
-        for (const h of document.querySelectorAll('header,[data-sticky]')) { const hs = getComputedStyle(h); if (hs.position === 'fixed' || hs.position === 'sticky') { const hr = h.getBoundingClientRect(); if (hr.top <= 0 && !h.contains(e)) headerBottom = Math.max(headerBottom, hr.bottom); } }
         const inView = r.bottom > 0 && r.top < innerHeight && r.width > 0 && r.height > 0;
-        const cx = Math.min(Math.max(r.left + r.width / 2, 0), innerWidth - 1), cy = Math.min(Math.max(r.top + Math.min(r.height / 2, 12), 0), innerHeight - 1);
-        const hit = document.elementFromPoint(cx, cy);
-        const obscured = r.top < headerBottom - 1 && !(hit && (e === hit || e.contains(hit)));
-        return { key: (e.id || e.tagName) + ':' + (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 30) + '@' + Math.round(r.top + scrollY) + ',' + Math.round(r.left), ring, inView, obscured, w: Math.round(r.width), h: Math.round(r.height) };
+        // verdeckt = ein festes oder klebendes Element ohne den Fokus überlappt das fokussierte Element (streng, auch teilweise)
+        const by = [];
+        for (const f of document.querySelectorAll('body *')) {
+          const fs = getComputedStyle(f);
+          if ((fs.position !== 'fixed' && fs.position !== 'sticky') || f.contains(e) || e.contains(f) || fs.visibility === 'hidden' || fs.display === 'none') continue;
+          if (f.closest('dialog:not([open])') || f.hidden) continue;
+          const fr = f.getBoundingClientRect(); if (!fr.width || !fr.height) continue;
+          const ov = Math.min(r.bottom, fr.bottom) - Math.max(r.top, fr.top) > 1 && Math.min(r.right, fr.right) - Math.max(r.left, fr.left) > 1;
+          if (ov) {
+            // liegt das fokussierte Element in der Überlappung oben (z. B. Skip-Link über dem Header), zählt es nicht als verdeckt
+            const ox = (Math.max(r.left, fr.left) + Math.min(r.right, fr.right)) / 2, oy = (Math.max(r.top, fr.top) + Math.min(r.bottom, fr.bottom)) / 2;
+            const hit = document.elementFromPoint(Math.min(Math.max(ox, 0), innerWidth - 1), Math.min(Math.max(oy, 0), innerHeight - 1));
+            if (hit && (hit === e || e.contains(hit))) continue;
+          }
+          if (ov) by.push(f.tagName.toLowerCase() + (f.className ? '.' + String(f.className).split(' ')[0] : ''));
+        }
+        return { key: (e.id || e.tagName) + ':' + (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 30) + '@' + Math.round(r.top + scrollY) + ',' + Math.round(r.left), ring, inView, obscured: by.length > 0, by: by.join(','), w: Math.round(r.width), h: Math.round(r.height) };
       });
       if (!s) continue; if (seen.has(s.key)) break; seen.add(s.key); stops.push(s);
     }
-    R.keyboard = { stops: stops.length, noRing: stops.filter(s => !s.ring).map(s => s.key), notVisible: stops.filter(s => !s.inView).map(s => s.key), obscured: stops.filter(s => s.obscured).map(s => s.key) };
+    R.keyboard[vname] = { stops: stops.length, noRing: stops.filter(s => !s.ring).map(s => s.key), notVisible: stops.filter(s => !s.inView).map(s => s.key), obscured: stops.filter(s => s.obscured).map(s => s.key + ' unter ' + s.by) };
     await ctx.close();
   }
 
@@ -64,7 +76,7 @@ const WIDTHS = [320, 360, 390, 414, 480, 600, 768, 1024, 1280, 1440, 1920];
     await ctx.close();
   }
   fs.writeFileSync(`${out}.json`, JSON.stringify(R, null, 2));
-  const sum = { axeNormal: R.axe.normal.length, axeReduced: R.axe.reduced.length, axeIds: [...new Set([...R.axe.normal, ...R.axe.reduced].map(v => `${v.id}(${v.n})`))], tabStops: R.keyboard.stops, noRing: R.keyboard.noRing.length, notVisible: R.keyboard.notVisible.length, obscured: R.keyboard.obscured.length, overflowWidths: R.widths.filter(x => x.over > 0).map(x => x.w), smallTargets: R.widths.reduce((a, x) => Math.max(a, x.smallTargets), 0) };
+  const sum = { axeNormal: R.axe.normal.length, axeReduced: R.axe.reduced.length, axeIds: [...new Set([...R.axe.normal, ...R.axe.reduced].map(v => `${v.id}(${v.n})`))], keyboard: Object.fromEntries(Object.entries(R.keyboard).map(([k, v]) => [k, { stops: v.stops, noRing: v.noRing.length, notVisible: v.notVisible.length, obscured: v.obscured.length }])), overflowWidths: R.widths.filter(x => x.over > 0).map(x => x.w), smallTargets: R.widths.reduce((a, x) => Math.max(a, x.smallTargets), 0) };
   console.log(JSON.stringify(sum));
   await b.close();
 })();
