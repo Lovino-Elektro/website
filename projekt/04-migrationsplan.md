@@ -39,7 +39,7 @@ Die neue Seite wird rein KI-gebaut und flach: fertige HTML-Dateien und eine CSS-
 | Neubau | Mehrfamilienhaus, Terrassenhäuser Niederrohrdorf, EFH Langnau am Albis, Raiffeisen Windisch |
 | Service | noch keine → 3–5 typische Serviceeinsätze dokumentieren |
 
-Vollständige Liste mit alten und neuen URLs: `docs/redirects.csv`.
+Vollständige Liste mit alten und neuen URLs: `projekt/redirects.csv`.
 
 ## Ablauf
 

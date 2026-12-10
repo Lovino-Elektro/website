@@ -1,6 +1,6 @@
 // Statischer Server mit gzip für Text, wie GitHub Pages: node tools/serve-gzip.js <ordner> <port>
 const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib');
-const [dir, port] = [process.argv[2] || 'site', +(process.argv[3] || 8791)];
+const [dir, port] = [process.argv[2] || 'docs', +(process.argv[3] || 8791)];
 const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.json': 'application/json' };
 http.createServer((q, r) => {
   let f = path.join(dir, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html';
