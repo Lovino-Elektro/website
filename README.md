@@ -13,6 +13,12 @@ Neue Website für die Lovino Elektro GmbH mit Fokus auf Service, Umbau und Alarm
 | `prototype/` | Entscheidungsübersicht (`index.html`), drei Startseiten-Varianten (`v1`–`v3`), Design-Tokens |
 | `tools/` | Skripte für Extraktion, Redirects, Bilder (`build_images.py`), Logo (`trace_logo.py`), Messung (`measure.js`), Prüfung (`audit.js`, `functest.js`), Screenshots (`shots.js`), gzip-Server (`serve-gzip.js`) |
 
+## Hosting
+
+GitHub Pages, gratis bei öffentlichem Repo. Der Workflow `.github/workflows/pages.yml` veröffentlicht bei jedem Push auf `main` nur den Ordner `site/`. Einmalig nötig: Settings → Pages → Source «GitHub Actions», danach Custom domain `lovinoelektro.ch` eintragen und «Enforce HTTPS» aktivieren.
+
+Alte WordPress-Adressen leiten über Weiterleitungsseiten in `site/` weiter (`python3 tools/build_redirects_html.py`, Quelle `docs/redirects.csv`).
+
 ## Mockup ansehen
 
 ```bash
