@@ -1,0 +1,36 @@
+# robots.txt – Lovino Elektro (Entwurf)
+# Alle Suchmaschinen und KI-Crawler dürfen die ganze Seite lesen.
+# Training-Bots (GPTBot, ClaudeBot, Google-Extended) sind ebenfalls erlaubt,
+# Entscheid offen: siehe Frage «KI-Training erlauben?».
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://lovinoelektro.ch/sitemap.xml

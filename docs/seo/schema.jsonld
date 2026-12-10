@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Electrician",
+      "@id": "https://lovinoelektro.ch/#org",
+      "name": "Lovino Elektro GmbH",
+      "url": "https://lovinoelektro.ch/",
+      "logo": "https://lovinoelektro.ch/assets/img/logo.svg",
+      "foundingDate": "1988",
+      "founder": { "@id": "https://lovinoelektro.ch/ueber-uns/#simone-lovino" },
+      "telephone": "+41 56 450 27 27",
+      "email": "info@lovino-elektro.ch",
+      "address": { "@type": "PostalAddress", "streetAddress": "Dohlenzelgstrasse 11", "postalCode": "5210", "addressLocality": "Windisch", "addressRegion": "AG", "addressCountry": "CH" },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:15", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "13:00", "closes": "18:00" }
+      ],
+      "areaServed": ["Windisch", "Brugg", "Niederrohrdorf", "[Einzugsgebiet ergänzen]"],
+      "department": { "@id": "https://lovinoelektro.ch/kontakt/#filiale-niederrohrdorf" },
+      "employee": [
+        { "@id": "https://lovinoelektro.ch/ueber-uns/#daniele-lovino" },
+        { "@id": "https://lovinoelektro.ch/ueber-uns/#daniel-frei" },
+        { "@id": "https://lovinoelektro.ch/ueber-uns/#patrizio-menini" }
+      ],
+      "sameAs": [
+        "https://de-de.facebook.com/lovinoelektro/",
+        "https://www.houzy.ch/handwerker?partnerId=60374000010305773",
+        "[Google-Unternehmensprofil, local.ch, search.ch, Moneyhouse ergänzen]"
+      ]
+    },
+    {
+      "@type": "Electrician",
+      "@id": "https://lovinoelektro.ch/kontakt/#filiale-niederrohrdorf",
+      "name": "Lovino Elektro GmbH, Filiale Niederrohrdorf",
+      "parentOrganization": { "@id": "https://lovinoelektro.ch/#org" },
+      "telephone": "+41 56 450 27 27",
+      "address": { "@type": "PostalAddress", "streetAddress": "Heitersbergstrasse 14", "postalCode": "5443", "addressLocality": "Niederrohrdorf", "addressRegion": "AG", "addressCountry": "CH" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lovinoelektro.ch/ueber-uns/#daniele-lovino",
+      "name": "Daniele Lovino",
+      "jobTitle": "Geschäftsführer",
+      "worksFor": { "@id": "https://lovinoelektro.ch/#org" },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "Eidg. dipl. Elektroinstallateur" },
+        { "@type": "EducationalOccupationalCredential", "name": "Sicherheitsberater EFA" },
+        { "@type": "EducationalOccupationalCredential", "name": "Projektleiter EFA" }
+      ],
+      "knowsAbout": ["Elektroinstallation", "Elektrische Sicherheit", "Sicherheitsnachweis", "Alarmanlagen"],
+      "sameAs": ["[LinkedIn-Profil ergänzen]"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/#service",
+      "name": "Verteilung ersetzen",
+      "serviceType": "Ersatz von Elektroverteilungen und Sicherungskästen",
+      "provider": { "@id": "https://lovinoelektro.ch/#org" },
+      "areaServed": ["Windisch", "Brugg", "Niederrohrdorf"]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/",
+      "url": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/",
+      "name": "Verteilung ersetzen in Windisch, Brugg und Niederrohrdorf",
+      "inLanguage": "de-CH",
+      "datePublished": "2027-01-15",
+      "dateModified": "2027-01-15",
+      "author": { "@id": "https://lovinoelektro.ch/ueber-uns/#daniele-lovino" },
+      "publisher": { "@id": "https://lovinoelektro.ch/#org" },
+      "about": { "@id": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/#service" },
+      "mentions": [
+        { "@type": "Thing", "name": "Fehlerstrom-Schutzschalter (FI)" },
+        { "@type": "Thing", "name": "Niederspannungs-Installationsverordnung (NIV)" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/#faq",
+      "isPartOf": { "@id": "https://lovinoelektro.ch/umbau/verteilung-ersetzen/" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wann muss eine Elektroverteilung ersetzt werden?",
+          "acceptedAnswer": { "@type": "Answer", "text": "[Antwort von Daniele Lovino, wortgleich mit dem sichtbaren Text auf der Seite]" }
+        }
+      ]
+    }
+  ]
+}

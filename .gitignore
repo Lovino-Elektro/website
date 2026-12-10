@@ -1,0 +1,5 @@
+# Spiegel der alten Seite: nur lokale Referenz (Entscheid: nicht ins Repository)
+archive/mirror/
+archive/wget.log
+node_modules/
+.DS_Store

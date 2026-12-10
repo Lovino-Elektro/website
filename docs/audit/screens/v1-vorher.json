@@ -1,0 +1,166 @@
+{
+  "url": "http://localhost:8765/v1/index.html",
+  "axe": {
+    "normal": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "n": 3,
+        "sample": ".entry[role=\"listitem\"][href$=\"#service\"]"
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "n": 1,
+        "sample": "p > .tel[href=\"tel:+41564502727\"]"
+      },
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "n": 1,
+        "sample": "aside"
+      }
+    ],
+    "reduced": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "n": 3,
+        "sample": ".entry[role=\"listitem\"][href$=\"#service\"]"
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "n": 1,
+        "sample": "p > .tel[href=\"tel:+41564502727\"]"
+      },
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "n": 1,
+        "sample": "aside"
+      }
+    ]
+  },
+  "keyboard": {
+    "stops": 47,
+    "noRing": [],
+    "notVisible": [],
+    "obscured": [
+      "A:Zum Inhalt springen@8,8"
+    ]
+  },
+  "widths": [
+    {
+      "w": 320,
+      "over": 15,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 360,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 390,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 414,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 480,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 600,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 768,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 1024,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 1280,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 1440,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    },
+    {
+      "w": 1920,
+      "over": 0,
+      "smallTargets": 3,
+      "small": [
+        "A:Datenschutzerklärung 143x18",
+        "impressum:Impressum 72x18",
+        "datenschutz:Datenschutz 81x18"
+      ]
+    }
+  ],
+  "targets": {}
+}

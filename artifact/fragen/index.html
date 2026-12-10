@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovino Relaunch Fragen</title>
+<meta name="claude:search" content="Entscheidungsbogen für einen Website-Relaunch eines Elektro-Installateurs mit Fokus Service, Umbau und Alarm. Man wählt eine von drei Startseiten-Varianten, beantwortet gruppierte Fragen zu Inhalt, Technik, Recht, SEO und GEO und sieht den Fortschritt. Beantwortete Fragen klappen zu, Antworten werden gespeichert und lassen sich als JSON exportieren. Heller, sachlicher Fragebogen mit orangem Akzent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  Arbeitsbogen für einen Entscheid, sachlich, ruhig
+   IDEA   Abnahmeprotokoll eines Elektrikers: Punkt für Punkt, Status abhaken
+   PICTURE Fortschrittsband oben mit Zähler je Gruppe; Varianten als echte Vorschaubilder
+   COLOUR weiss / anthrazit, Lovino-Orange als einziger Akzent, Grün nur für erledigt
+   TYPE   Barlow Semi Condensed 700 + Barlow
+   LAYOUT links Gruppen-Navigation mit Zählern, rechts Fragen; mobil eine Spalte */
+:root{color-scheme:light dark;--bg:light-dark(#F3F3F0,#141516);--card:light-dark(#FFFFFF,#1E1F21);--ink:light-dark(#1D1E20,#ECECE8);--ink2:light-dark(#4A4C50,#B4B6B1);--line:light-dark(#DADBD7,#34363A);--acc:light-dark(#C93C00,#FF7A3D);--accbg:light-dark(#FFE9DF,#3A2216);--ok:light-dark(#1E7F4F,#5CC48E);--okbg:light-dark(#E3F2EA,#173326);--wait:light-dark(#5F5A00,#E2D66B);--waitbg:light-dark(#F6F2C9,#33301A);--head:#141516}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,'Helvetica Neue',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Semi Condensed','Arial Narrow',Arial,sans-serif;font-weight:700;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,44px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:19px;line-height:1.2}
+a{color:var(--acc)}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{background:var(--head);color:#fff;padding:18px max(5vw,16px)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;gap:16px 28px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.brand{display:flex;gap:14px;align-items:center}.brand img{height:38px;width:auto}
+.brand small{display:block;color:#B4B6B1;font-size:14px}
+.save{font-size:14px;color:#B4B6B1;white-space:nowrap}
+.band{background:var(--head);color:#fff;padding:8px max(5vw,16px) 28px}
+.band .in{max-width:1240px;margin:0 auto}
+.band h1{color:#fff;margin:10px 0 8px}.band p{color:#C9CBC6;max-width:70ch;margin:0 0 18px}
+.meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.m{background:#24262A;border-radius:8px;padding:12px 14px;text-decoration:none;color:#fff;display:block}
+.m b{font:700 15px Barlow,sans-serif;display:block}
+.m span{font-size:13px;color:#B4B6B1}
+.m i{display:block;height:6px;border-radius:6px;background:#3A3C40;margin-top:8px;overflow:hidden}
+.m i u{display:block;height:100%;background:#FF4D00;text-decoration:none;width:0;transition:width .3s}
+.total{display:flex;align-items:baseline;gap:10px;margin:18px 0 12px}
+.total strong{font:700 clamp(36px,5vw,52px)/1 'Barlow Semi Condensed',sans-serif;color:#fff}
+.total span{color:#C9CBC6}
+.wrap{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 64px}
+.grp{margin-bottom:36px}
+.grp>p{color:var(--ink2);margin:0 0 16px;max-width:70ch}
+details.q{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+details.q[open]{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+details.q>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:start}
+details.q>summary::-webkit-details-marker{display:none}
+.qt{font-weight:600;font-size:17px}
+.qa{grid-column:1/-1;font-size:14px;color:var(--ink2)}
+.qa b{color:var(--ink);font-weight:500}
+.pill{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap;background:var(--accbg);color:var(--acc)}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.wait{background:var(--waitbg);color:var(--wait)}
+.qb{padding:0 18px 18px}
+.why{font-size:15px;color:var(--ink2);margin:0 0 12px;max-width:72ch}
+.rec{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--bg);border-radius:8px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.rec b{color:var(--acc)}
+.opts{display:grid;gap:8px;margin:0 0 12px}
+.opts label{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-height:46px}
+.opts label:hover{border-color:var(--acc)}
+.opts input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc);flex:none}
+.opts small{display:block;color:var(--ink2);font-size:14px}
+input[type=text],textarea{width:100%;font-size:16px;padding:12px 14px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:6px;background:var(--card)}
+textarea{min-height:70px;resize:vertical}
+.lbl{font-size:14px;font-weight:600;margin:4px 0 6px;display:block}
+.btn{min-height:44px;padding:9px 16px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-weight:600}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+:root[data-theme=dark] .btn.p{color:#141516}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.p{color:#141516}}
+.btn.s{min-height:38px;padding:6px 12px;font-size:14px;border-color:var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.vars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:4px 0 14px}
+.var{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.var.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.shots{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:6px;background:var(--bg);padding:8px}
+.shots img{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--line)}
+.vb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vb p{margin:0;font-size:15px;color:var(--ink2)}
+.vb ul{margin:0;padding-left:18px;font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--accbg);color:var(--acc);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.vote{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.vote button{min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;cursor:pointer;font-size:14px;font-weight:600}
+.vote button[aria-pressed=true]{border-color:var(--acc);background:var(--accbg);color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.scroll{overflow-x:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.log{list-style:none;margin:0;padding:0;font-size:14px}.log li{padding:6px 0;border-bottom:1px solid var(--line)}
+.log time{color:var(--ink2);margin-right:8px;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.msg{font-size:14px;font-weight:600;color:var(--ok)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.filters button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-weight:600;font-size:14px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:900px){.vars{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:600}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="brand"><img src="img/logo-weiss.png" alt="Lovino Elektro" width="120" height="38"><div><strong>Website-Relaunch</strong><small>Service · Umbau · Alarm</small></div></div>
+  <span class="save" id="save" role="status">Wird geladen …</span>
+</div></header>
+
+<section class="band"><div class="in">
+  <h1>Offene Fragen für den Relaunch</h1>
+  <p>Jede Antwort bestimmt Texte, Technik oder Struktur der neuen Seite. Zu jeder Frage steht meine Empfehlung. Beantwortete Fragen klappen zu und lassen sich jederzeit wieder öffnen und ändern. Ihre Antworten werden automatisch gespeichert, ich lese sie direkt aus.</p>
+  <div class="total"><strong id="tot">0 / 0</strong><span>Fragen beantwortet oder zurückgestellt</span></div>
+  <nav class="meter" id="meter" aria-label="Gruppen"></nav>
+</div></section>
+
+<main class="wrap">
+  <div class="filters" role="group" aria-label="Filter">
+    <button data-f="all" aria-pressed="true">Alle</button><button data-f="open" aria-pressed="false">Nur offene</button><button data-f="done" aria-pressed="false">Erledigte</button>
+  </div>
+  <div id="groups"></div>
+
+  <section class="grp" id="verlauf">
+    <h2>Verlauf und Export</h2>
+    <div class="two">
+      <div class="card"><h3>Entscheidungsverlauf</h3><ul class="log" id="log"></ul></div>
+      <div class="card"><h3>Agenten-Aktivität bisher</h3>
+        <div class="scroll"><table class="stack"><thead><tr><th>Aufgabe</th><th>Wer</th><th>Status</th></tr></thead><tbody id="agents"></tbody></table></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>JSON</h3>
+      <p class="why">Sicherung oder Übergabe in einen neuen Chat. Import überschreibt die gespeicherten Antworten.</p>
+      <div class="row"><button class="btn p" id="copy">JSON kopieren</button><button class="btn" id="imp">JSON importieren</button><span class="msg" id="msg" role="status"></span></div>
+      <label class="lbl" for="json" style="margin-top:12px">Daten</label>
+      <textarea id="json" style="min-height:150px;font:13px/1.45 ui-monospace,Menlo,monospace"></textarea>
+    </div>
+  </section>
+</main>
+
+<script>
+{
+const G=[
+ {id:'entschieden',t:'Bereits entschieden',d:'Ihre Antworten aus dem Chat. Hier nur zur Kontrolle und zum Ändern.'},
+ {id:'richtung',t:'Richtung und Auftritt',d:'Variante, Zielgruppe, Logo und Bilder bestimmen das Aussehen.'},
+ {id:'inhalt',t:'Inhalte und Fakten',d:'KI-Systeme zitieren Seiten mit konkreten Zahlen, Expertenaussagen und Quellen. Diese Fakten kann nur Lovino liefern.'},
+ {id:'technik',t:'Technik und Recht',d:'Domain, Hosting, Formular und Tracking für die flache, KI-gepflegte Seite.'},
+ {id:'geo',t:'Sichtbarkeit: SEO und GEO',d:'Einheitliche Firmendaten auf allen Plattformen und regelmässige Aktualisierung.'}
+];
+const Q=[
+ {id:'notdienst',g:'entschieden',t:'Gibt es einen Notdienst ausserhalb der Bürozeiten?',why:'Die Seite verspricht nur, was stimmt.',type:'single',o:['Ja, 24/7','Ja, eingeschränkt','Nein, nur Bürozeiten'],pre:'Nein, nur Bürozeiten'},
+ {id:'pflege',g:'entschieden',t:'Wie wird die Seite gebaut und gepflegt?',why:'Bestimmt die Architektur.',type:'single',o:['Rein KI-gebaut, flaches HTML ohne Framework, sehr wartungsarm','Astro mit Komponenten','WordPress'],pre:'Rein KI-gebaut, flaches HTML ohne Framework, sehr wartungsarm'},
+ {id:'email',g:'entschieden',t:'Welche E-Mail-Adresse erscheint öffentlich?',why:'Pflichtangabe im Impressum, auch im JSON-LD und auf allen Plattformen.',type:'text',pre:'info@lovino-elektro.ch'},
+ {id:'variante',g:'richtung',t:'Welche Startseiten-Variante soll weiterentwickelt werden?',why:'Alle drei nutzen denselben Style Guide und echte Inhalte. Bewerten Sie jede einzeln, Kombinieren ist möglich.',type:'variant',rec:'v1'},
+ {id:'zielgruppe',g:'richtung',t:'Wer ist die wichtigste Zielgruppe?',why:'Bestimmt Tonalität, Beispiele und Reihenfolge der Inhalte.',type:'single',o:['Privatkunden mit Wohneigentum','Verwaltungen und Genossenschaften','Gewerbe und Industrie','Gleich gewichtet'],rec:'Privatkunden mit Wohneigentum'},
+ {id:'logo',g:'richtung',t:'Wie gehen wir mit dem Logo um?',why:'Das Badge «30 Jahre» ist veraltet (Gründung 1988). Ein SVG fehlt.',type:'single',o:['Logo ohne Badge, Zusatz «seit 1988»','Logo sanft modernisieren lassen','Unverändert lassen'],rec:'Logo ohne Badge, Zusatz «seit 1988»'},
+ {id:'fotos',g:'richtung',t:'Ist ein neues Fotoshooting möglich?',why:'Die heutigen Bilder sind klein (Slider 1140×400 px). Eigene Fotos sind auch ein E-E-A-T-Signal.',type:'single',o:['Ja, professionelles Shooting','Ja, eigene Handyfotos nach Motivliste','Nein, bestehende Bilder verwenden'],rec:'Ja, professionelles Shooting'},
+ {id:'service',g:'inhalt',t:'Welche Service-Leistungen sollen eigene Abschnitte erhalten?',why:'Grundlage für /service/ und die FAQ.',type:'multi',o:['Störungsbehebung','Reparaturen und Kleinaufträge','Sicherheitsnachweis / periodische Kontrolle','Wartungsverträge für Liegenschaften','Geräteanschlüsse (Küche, Waschküche)'],rec:['Störungsbehebung','Reparaturen und Kleinaufträge','Sicherheitsnachweis / periodische Kontrolle']},
+ {id:'alarm',g:'inhalt',t:'Welche Alarm-Leistungen bietet Lovino an?',why:'Sie liefern das später. Bis dahin plane ich die Unterseiten mit Platzhaltern. Sie können hier schon vorläufig ankreuzen.',type:'multi',o:['Einbruchmeldeanlagen','Videoüberwachung','Zutrittskontrolle','Notlicht / Sicherheitsbeleuchtung','Brandmelder','Fernüberwachung / Alarmzentrale'],later:true,pre:'später'},
+ {id:'gebiet',g:'inhalt',t:'Welche Gemeinden gehören zum Einzugsgebiet?',why:'Steht im Text, im JSON-LD (areaServed) und im Google-Profil. Lokale Suchen laufen über Ortsnamen.',type:'text',rec:'Windisch, Brugg, Hausen, Gebenstorf, Turgi, Baden, Niederrohrdorf, Oberrohrdorf, Mellingen'},
+ {id:'zahlen',g:'inhalt',t:'Welche eigenen Zahlen dürfen wir veröffentlichen?',why:'Konkrete Zahlen erhöhen laut Princeton-GEO-Studie die Sichtbarkeit in KI-Antworten deutlich. Nur echte Werte, nichts geschätzt.',type:'multi',o:['Anzahl Mitarbeitende und Lernende','Einsätze oder Aufträge pro Jahr','Ersetzte Verteilungen pro Jahr','Typische Dauer eines Serviceeinsatzes','Anzahl Servicefahrzeuge','Ausgebildete Lernende seit 1988'],rec:['Anzahl Mitarbeitende und Lernende','Anzahl Servicefahrzeuge','Ausgebildete Lernende seit 1988'],note:true},
+ {id:'preise',g:'inhalt',t:'Sollen Richtpreise erscheinen?',why:'Preisfragen sind die häufigste Suchintention («Was kostet ein Tableau-Ersatz?»). Spannen statt Fixpreise reichen.',type:'single',o:['Ja, Preisspannen für Standardarbeiten','Nur Ablauf und Kostenfaktoren, keine Zahlen','Nein'],rec:'Nur Ablauf und Kostenfaktoren, keine Zahlen'},
+ {id:'zitate',g:'inhalt',t:'Darf Daniele Lovino als Fachautor mit Zitaten auftreten?',why:'Expertenzitate mit Namen und Qualifikation sind ein starker Vertrauensanker. Jedes Zitat wird vorab freigegeben.',type:'single',o:['Ja, ich gebe jedes Zitat frei','Ja, Interview von 30 Minuten, daraus Zitate','Nein'],rec:'Ja, Interview von 30 Minuten, daraus Zitate'},
+ {id:'referenzen',g:'inhalt',t:'Dürfen Referenzen mit Ort, Jahr und Objektart genannt werden?',why:'«EFH Remigen, 2019, Sanierung» ist zitierfähig, «Projekt 3» nicht. Kundennamen nur mit Einverständnis.',type:'single',o:['Ja, Ort, Jahr und Objektart','Ja, zusätzlich Kundennamen wo erlaubt','Nur Objektart, ohne Ort'],rec:'Ja, Ort, Jahr und Objektart'},
+ {id:'quali',g:'inhalt',t:'Welche Mitgliedschaften und Qualifikationen fehlen noch?',why:'Zum Beispiel EIT.swiss, Konzessionen des Netzbetreibers, Herstellerzertifikate für Alarm- oder Ladesysteme.',type:'text',rec:'EIT.swiss Mitglied? Installationsbewilligung ESTI? Herstellerpartner?'},
+ {id:'filiale',g:'inhalt',t:'Gelten in Niederrohrdorf dieselben Öffnungszeiten?',why:'Die alte Seite nennt Zeiten nur für Windisch.',type:'single',o:['Ja, gleich wie Windisch','Nein, eigene Zeiten (bitte unten notieren)','Filiale ohne Publikumsverkehr'],rec:'Ja, gleich wie Windisch'},
+ {id:'domain',g:'technik',t:'Welche Domain ist die Hauptadresse?',why:'Die Website läuft auf lovinoelektro.ch, die E-Mail auf lovino-elektro.ch. Für Google und KI braucht es eine Hauptdomain, die andere leitet weiter.',type:'single',o:['lovinoelektro.ch (wie heute)','lovino-elektro.ch (wie E-Mail)'],rec:'lovinoelektro.ch (wie heute)'},
+ {id:'uid',g:'technik',t:'Wie lautet die UID (CHE-…)?',why:'Gehört ins Impressum und ins JSON-LD (vatID). Ich kann sie auch im Handelsregister nachschlagen.',type:'text',rec:'Bitte im Handelsregister nachschlagen'},
+ {id:'hosting',g:'technik',t:'Wo soll die Seite gehostet werden?',why:'Flaches HTML läuft überall. Schweizer Hosting erleichtert den Datenschutz.',type:'single',o:['Schweizer Hoster (z. B. Infomaniak, Hostpoint)','Beim heutigen Anbieter bleiben','Statisches Hosting (z. B. Cloudflare Pages)'],rec:'Schweizer Hoster (z. B. Infomaniak, Hostpoint)'},
+ {id:'formular',g:'technik',t:'Wie sollen Anfragen aus dem Formular ankommen?',why:'Eine flache Seite hat keinen eigenen Server. Fotos-Upload braucht einen Dienst oder ein kleines PHP-Skript beim Hoster.',type:'single',o:['PHP-Mailer beim Schweizer Hoster, an info@','Formular-Dienst mit Sitz CH/EU','Kein Formular, nur Telefon und E-Mail-Link'],rec:'PHP-Mailer beim Schweizer Hoster, an info@'},
+ {id:'ads',g:'technik',t:'Soll Google Ads weiterlaufen?',why:'Auf der alten Seite ist ein Ads-Tag aktiv. Weiterbetrieb braucht Cookie-Einwilligung und Konversionsmessung.',type:'single',o:['Ja, mit Konversion auf Anruf und Formular','Nein, abschalten','Später entscheiden'],rec:'Später entscheiden',later:true},
+ {id:'analytics',g:'technik',t:'Welche Besucherstatistik?',why:'Ohne Cookies bleibt die Seite banner-frei.',type:'single',o:['Cookielose Statistik (z. B. Plausible, Matomo ohne Cookies)','Google Analytics 4','Keine'],rec:'Cookielose Statistik (z. B. Plausible, Matomo ohne Cookies)'},
+ {id:'archiv',g:'technik',t:'Was von der Sicherung der alten Seite kommt ins Repository?',why:'Die Sicherung umfasst rund 70 MB. Die Originalbilder brauchen wir, der Mirror ist nur Referenz.',type:'single',o:['Originalbilder, Texte und API-Daten, ohne Mirror','Alles inklusive Mirror (50 MB)','Nichts, nur extrahierte Texte'],rec:'Originalbilder, Texte und API-Daten, ohne Mirror'},
+ {id:'kitraining',g:'geo',t:'Dürfen KI-Firmen die Texte auch zum Training nutzen?',why:'Such- und Abruf-Bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot) sind sowieso erlaubt. Training-Bots (GPTBot, ClaudeBot, Google-Extended) erhöhen die Bekanntheit der Marke in den Modellen.',type:'single',o:['Ja, alle Bots erlauben','Nein, nur Such- und Abruf-Bots'],rec:'Ja, alle Bots erlauben'},
+ {id:'plattformen',g:'geo',t:'Auf welchen Plattformen ist Lovino heute eingetragen?',why:'Name, Adresse, Telefon und Leistungen müssen überall identisch sein. Ich prüfe und gleiche die Einträge ab.',type:'multi',o:['Google-Unternehmensprofil Windisch','Google-Unternehmensprofil Niederrohrdorf','local.ch','search.ch','Houzy','Moneyhouse','Facebook','Instagram','LinkedIn (Firma)'],rec:['Google-Unternehmensprofil Windisch','Houzy','Facebook']},
+ {id:'linkedin',g:'geo',t:'Gibt es ein LinkedIn-Profil von Daniele Lovino?',why:'Wird im JSON-LD als sameAs verknüpft und stärkt die Autorität des Fachautors.',type:'text',rec:'Link einfügen oder «nein»'},
+ {id:'frische',g:'geo',t:'Wie oft soll die Seite aktualisiert werden?',why:'KI-Systeme bevorzugen kürzlich aktualisierte Seiten. Mit der flachen Seite erledigt Claude das aus Ihren Stichworten.',type:'single',o:['Monatlich: eine neue Referenz oder ein aktualisierter Ratgeber','Quartalsweise','Nur bei Bedarf'],rec:'Monatlich: eine neue Referenz oder ein aktualisierter Ratgeber'},
+ {id:'monitoring',g:'geo',t:'Soll die Sichtbarkeit in ChatGPT, Perplexity, Claude und Google-AI monatlich geprüft werden?',why:'30 bis 50 typische Suchfragen («Elektriker Störung Brugg», «Alarmanlage Windisch») monatlich testen und Zitate dokumentieren.',type:'single',o:['Ja, monatlicher Bericht','Ja, quartalsweise','Nein'],rec:'Ja, monatlicher Bericht'},
+ {id:'bewertungen',g:'geo',t:'Sollen Kundinnen und Kunden aktiv um Google-Bewertungen gebeten werden?',why:'Echte Bewertungen stärken lokale Suche und Google Maps. Zum Beispiel per Karte oder QR-Code nach dem Einsatz.',type:'single',o:['Ja, nach jedem abgeschlossenen Auftrag','Ja, gelegentlich','Nein'],rec:'Ja, nach jedem abgeschlossenen Auftrag'}
+];
+const V=[
+ {id:'v1',n:'V1 Service-Leitstelle',rec:true,d:'Hell und klar. Drei gleichwertige Einstiege Service, Umbau, Alarm im ersten Bildschirm.',p:['Schwerpunkte sofort sichtbar','Jede Karte führt auf eine Pfeilerseite'],c:['Weniger emotional']},
+ {id:'v2',n:'V2 Anliegen-Assistent',d:'Dunkler Hero mit Fragen-Assistent, der zur vorausgefüllten Anfrage führt.',p:['Höchste Anfragequote erwartet','Mobile Leiste «Anrufen»'],c:['Mehr JavaScript, passt weniger zur flachen Seite']},
+ {id:'v3',n:'V3 Familienbetrieb persönlich',d:'Daniele Lovino als Ansprechperson im Hero, jeder Bereich mit verantwortlicher Person.',p:['Starkes E-E-A-T-Signal','Nutzt die Teamporträts'],c:['Schwerpunkte erst beim Scrollen']}
+];
+const AG=[
+ ['Crawl lovinoelektro.ch, 21 Seiten, 551 Dateien','Orchestrator','fertig'],['WP-API-Export und 99 Originalbilder','Orchestrator','fertig'],['Texte extrahieren, Inventar, Redirects (31)','Orchestrator','fertig'],
+ ['Variante V1 bauen','Agent (Sonnet)','fertig'],['Variante V2 bauen','Agent (Sonnet)','fertig'],['Variante V3 bauen','Agent (Sonnet)','fertig'],
+ ['QA: 4 Seiten × 2 Breiten, Überlauf, Konsole, Bilder','Orchestrator','fertig, 0 Fehler'],['SEO/GEO-Konzept, robots.txt, llms.txt, JSON-LD','Orchestrator','fertig'],['Fragebogen','Orchestrator','aktiv']
+];
+const K='lovino-fragen-v1',DOC='entscheide/stand';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now=()=>{const d=new Date();return d.toLocaleDateString('de-CH')+' '+d.toLocaleTimeString('de-CH',{hour:'2-digit',minute:'2-digit'})};
+let S={answers:{},notes:{},votes:{},vnotes:{},log:[]};
+let db=null,ready=false,timer=null,filter='all';
+for(const q of Q){if(q.pre!==undefined)S.answers[q.id]=q.pre}
+try{const r=localStorage.getItem(K);if(r)S=merge(JSON.parse(r))}catch(e){}
+function merge(d){return{answers:Object.assign({},S.answers,d.answers||{}),notes:d.notes||{},votes:d.votes||{},vnotes:d.vnotes||{},log:Array.isArray(d.log)?d.log:[]}}
+const saveEl=document.getElementById('save');
+function status(q){const a=S.answers[q.id];if(q.type==='variant'){return Object.keys(S.votes).length?'done':'open'}
+ if(a==='später')return 'wait';if(Array.isArray(a))return a.length?'done':'open';return a&&String(a).trim()?'done':'open'}
+function show(q){const a=S.answers[q.id];if(q.type==='variant'){const e=Object.entries(S.votes);return e.length?e.map(([k,v])=>`${k.toUpperCase()}: ${v}`).join(' · '):''}
+ if(a==='später')return 'zurückgestellt';return Array.isArray(a)?a.join(', '):(a||'')}
+function recTxt(q){return Array.isArray(q.rec)?q.rec.join(', '):(q.type==='variant'?'V1 Service-Leitstelle':q.rec)}
+function control(q){const a=S.answers[q.id];
+ if(q.type==='text')return `<label class="lbl" for="t-${q.id}">Antwort</label><input type="text" id="t-${q.id}" data-q="${q.id}" value="${esc(a==='später'?'':a)}">`;
+ if(q.type==='variant')return `<div class="vars">${V.map(v=>`<article class="var ${S.votes[v.id]==='Freigeben'?'sel':''}"><div class="shots"><img src="img/${v.id}.jpg" alt="Desktop-Ansicht ${esc(v.n)}" width="800" height="556" loading="lazy"><img src="img/${v.id}-m.jpg" alt="Mobile Ansicht ${esc(v.n)}" width="260" height="563" loading="lazy"></div><div class="vb"><h3>${esc(v.n)}${v.rec?'<span class="tag">Empfehlung</span>':''}</h3><p>${esc(v.d)}</p><ul>${v.p.map(x=>`<li>${esc(x)}</li>`).join('')}${v.c.map(x=>`<li>Nachteil: ${esc(x)}</li>`).join('')}</ul><div class="vote" role="group" aria-label="Bewertung ${esc(v.n)}">${['Freigeben','Überarbeiten','Kombinieren','Ablehnen'].map(o=>`<button type="button" data-v="${v.id}" data-o="${o}" aria-pressed="${S.votes[v.id]===o}">${o}</button>`).join('')}</div><label class="lbl" for="vn-${v.id}">Feedback</label><textarea id="vn-${v.id}" data-vn="${v.id}" placeholder="Was übernehmen, was ändern?">${esc(S.vnotes[v.id])}</textarea></div></article>`).join('')}</div>`;
+ const multi=q.type==='multi',arr=Array.isArray(a)?a:[];
+ return `<div class="opts">${q.o.map((o,i)=>`<label><input type="${multi?'checkbox':'radio'}" name="q-${q.id}" id="q-${q.id}-${i}" data-q="${q.id}" value="${esc(o)}" ${(multi?arr.includes(o):a===o)?'checked':''}><span>${esc(o)}</span></label>`).join('')}</div>`}
+function render(){
+ const gEl=document.getElementById('groups');
+ gEl.innerHTML=G.map(g=>{const qs=Q.filter(q=>q.g===g.id).filter(q=>filter==='all'||(filter==='open'?status(q)==='open':status(q)!=='open'));if(!qs.length)return '';
+  return `<section class="grp" id="g-${g.id}"><h2>${esc(g.t)}</h2><p>${esc(g.d)}</p>${qs.map(q=>{const st=status(q),sum=show(q);
+   return `<details class="q" id="q-${q.id}" ${st==='open'?'open':''}><summary><span class="qt">${esc(q.t)}</span><span class="pill ${st==='done'?'ok':st==='wait'?'wait':''}">${st==='done'?'beantwortet':st==='wait'?'zurückgestellt':'offen'}</span>${sum?`<span class="qa">Antwort: <b>${esc(sum)}</b></span>`:''}</summary>
+   <div class="qb"><p class="why">${esc(q.why)}</p>${q.rec!==undefined?`<div class="rec"><span>Empfehlung: <b>${esc(recTxt(q))}</b></span>${q.type==='variant'?'':`<button type="button" class="btn s" data-rec="${q.id}">Übernehmen</button>`}</div>`:''}
+   ${control(q)}<div class="row" style="margin:-2px 0 10px">${q.later||q.id==='alarm'?`<button type="button" class="btn s" data-later="${q.id}">Später beantworten</button>`:''}${st!=='open'&&q.type!=='variant'?`<button type="button" class="btn s" data-clear="${q.id}">Antwort zurücksetzen</button>`:''}</div>
+   <label class="lbl" for="n-${q.id}">Notiz (optional)</label><textarea id="n-${q.id}" data-n="${q.id}" placeholder="Ergänzung, Zahl, Begründung …">${esc(S.notes[q.id])}</textarea></div></details>`}).join('')}</section>`}).join('')||'<p>Keine Fragen in diesem Filter.</p>';
+ meter();renderLog();
+}
+function meter(){let all=0,dn=0;
+ document.getElementById('meter').innerHTML=G.map(g=>{const qs=Q.filter(q=>q.g===g.id),d=qs.filter(q=>status(q)!=='open').length;all+=qs.length;dn+=d;
+  return `<a class="m" href="#g-${g.id}"><b>${esc(g.t)}</b><span>${d} von ${qs.length}</span><i><u style="width:${d/qs.length*100}%"></u></i></a>`}).join('');
+ document.getElementById('tot').textContent=`${dn} / ${all}`}
+function renderLog(){document.getElementById('log').innerHTML=S.log.slice(0,15).map(l=>`<li><time>${esc(l.t)}</time>${esc(l.e)}</li>`).join('')||'<li>Noch keine Änderungen</li>';
+ document.getElementById('json').value=JSON.stringify(exportObj(),null,2)}
+function exportObj(){return{projekt:'lovino-relaunch',stand:now(),antworten:S.answers,notizen:S.notes,varianten:S.votes,varianten_feedback:S.vnotes,verlauf:S.log}}
+function log(e){S.log.unshift({t:now(),e});S.log=S.log.slice(0,80)}
+function persist(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+ if(db&&ready){clearTimeout(timer);saveEl.textContent='Speichert …';timer=setTimeout(async()=>{try{await db.doc(DOC).set({...JSON.parse(JSON.stringify(S)),updated:new Date().toISOString()});saveEl.textContent='Gespeichert '+now().split(' ')[1]}catch(e){saveEl.textContent='Nur lokal gespeichert'}},700)}
+ else saveEl.textContent='Lokal gespeichert';
+ meter();renderLog()}
+function changed(id,msg,rerender){log(msg);persist();if(rerender){const open=[...document.querySelectorAll('details.q[open]')].map(d=>d.id);render();if(status(Q.find(q=>q.id===id))==='open'||rerender==='keep')open.forEach(i=>{const d=document.getElementById(i);if(d)d.open=true})}}
+const groups=document.getElementById('groups');
+groups.addEventListener('change',e=>{const el=e.target;
+ if(el.dataset.q){const q=Q.find(x=>x.id===el.dataset.q);
+  if(q.type==='multi')S.answers[q.id]=[...groups.querySelectorAll(`input[name="q-${q.id}"]:checked`)].map(x=>x.value);else S.answers[q.id]=el.value;
+  changed(q.id,`«${q.t}»: ${show(q)||'leer'}`,true)}
+ else if(el.dataset.n!==undefined){S.notes[el.dataset.n]=el.value;changed(el.dataset.n,`Notiz zu «${el.dataset.n}» gespeichert`,false)}
+ else if(el.dataset.vn){S.vnotes[el.dataset.vn]=el.value;changed('variante',`Feedback ${el.dataset.vn.toUpperCase()} gespeichert`,false)}});
+groups.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.v){S.votes[b.dataset.v]=b.dataset.o;changed('variante',`${b.dataset.v.toUpperCase()}: ${b.dataset.o}`,'keep')}
+ else if(b.dataset.rec){const q=Q.find(x=>x.id===b.dataset.rec);S.answers[q.id]=Array.isArray(q.rec)?[...q.rec]:q.rec;changed(q.id,`«${q.t}»: Empfehlung übernommen`,true)}
+ else if(b.dataset.later){S.answers[b.dataset.later]='später';changed(b.dataset.later,`«${b.dataset.later}» zurückgestellt`,true)}
+ else if(b.dataset.clear){delete S.answers[b.dataset.clear];changed(b.dataset.clear,`«${b.dataset.clear}» zurückgesetzt`,true)}});
+document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+document.getElementById('agents').innerHTML=AG.map(a=>`<tr><td data-l="Aufgabe">${esc(a[0])}</td><td data-l="Wer">${esc(a[1])}</td><td data-l="Status">${esc(a[2])}</td></tr>`).join('');
+const msg=document.getElementById('msg'),ta=document.getElementById('json');
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(ta.value);msg.textContent='Kopiert'}catch(e){ta.select();msg.textContent='Markiert, bitte manuell kopieren'}});
+document.getElementById('imp').addEventListener('click',()=>{try{const d=JSON.parse(ta.value);S=merge({answers:d.antworten,notes:d.notizen,votes:d.varianten,vnotes:d.varianten_feedback,log:d.verlauf});log('JSON importiert');persist();render();msg.textContent='Importiert'}catch(e){msg.textContent='Ungültiges JSON'}});
+render();saveEl.textContent='Lokal gespeichert';
+(async()=>{try{
+ const c=window.claude;if(!c||!c.use)return;db=await c.use('db');if(!db){saveEl.textContent='Lokal gespeichert';return}
+ const t=setTimeout(()=>{if(!ready)saveEl.textContent='Nur lokal gespeichert'},10000);
+ const snap=await db.doc(DOC).get();clearTimeout(t);
+ if(snap.exists){const d=snap.data();S=merge(d);try{localStorage.setItem(K,JSON.stringify(S))}catch(e){};render()}
+ ready=true;saveEl.textContent=snap.exists?'Synchronisiert':'Bereit, Antworten werden gespeichert';
+ if(!snap.exists&&(S.log.length||Object.keys(S.votes).length))persist();
+}catch(e){saveEl.textContent='Nur lokal gespeichert'}})();
+}
+</script>
+</body>
+</html>

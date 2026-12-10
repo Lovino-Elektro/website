@@ -1,0 +1,90 @@
+{
+  "url": "http://127.0.0.1:8791/index.html",
+  "axe": {
+    "normal": [],
+    "reduced": []
+  },
+  "keyboard": {
+    "390": {
+      "stops": 50,
+      "noRing": [],
+      "notVisible": [],
+      "obscured": []
+    },
+    "1440": {
+      "stops": 60,
+      "noRing": [],
+      "notVisible": [],
+      "obscured": []
+    }
+  },
+  "widths": [
+    {
+      "w": 320,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 360,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 390,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 414,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 480,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 600,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 768,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 1024,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 1280,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 1440,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    },
+    {
+      "w": 1920,
+      "over": 0,
+      "smallTargets": 0,
+      "small": []
+    }
+  ],
+  "targets": {}
+}

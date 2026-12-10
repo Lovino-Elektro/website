@@ -1,0 +1,1242 @@
+{
+  "source": "https://lovinoelektro.ch/",
+  "cms": "WordPress + Elementor Pro",
+  "pages": [
+    {
+      "id": 1141,
+      "slug": "datenschutzerklaerung",
+      "title": "Datenschutzerklärung",
+      "url": "https://lovinoelektro.ch/datenschutzerklaerung/",
+      "date": "2019-02-13T20:27:02",
+      "modified": "2019-02-13T20:58:06",
+      "categories": [],
+      "featured_image": null,
+      "images": [],
+      "words": 448
+    },
+    {
+      "id": 1098,
+      "slug": "impressum",
+      "title": "Impressum",
+      "url": "https://lovinoelektro.ch/impressum/",
+      "date": "2019-02-13T15:30:57",
+      "modified": "2020-04-14T16:57:36",
+      "categories": [],
+      "featured_image": null,
+      "images": [],
+      "words": 64
+    },
+    {
+      "id": 9,
+      "slug": "home",
+      "title": "Home",
+      "url": "https://lovinoelektro.ch/",
+      "date": "2018-08-23T11:29:50",
+      "modified": "2025-08-30T14:27:39",
+      "categories": [],
+      "featured_image": null,
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett-mit-Auto.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-09.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-05.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_4a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_3a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_2a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4196_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2023/04/PHP_Logo.png"
+      ],
+      "words": 949
+    }
+  ],
+  "projects": [
+    {
+      "id": 1825,
+      "slug": "spezial-anfertigung-holz-krohnleuchter-2",
+      "title": "Zentral Notlichtsystem",
+      "url": "https://lovinoelektro.ch/spezial-anfertigung-holz-krohnleuchter-2/",
+      "date": "2022-05-05T21:34:41",
+      "modified": "2022-07-18T12:23:59",
+      "categories": [
+        "Beleuchtung",
+        "Sicherheit"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-01.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-03.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1814,
+      "slug": "spezial-anfertigung-holz-krohnleuchter",
+      "title": "Spezial Anfertigung Holz-Krohnleuchter",
+      "url": "https://lovinoelektro.ch/spezial-anfertigung-holz-krohnleuchter/",
+      "date": "2022-05-05T21:33:11",
+      "modified": "2022-07-18T12:26:16",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-03.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-05.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1802,
+      "slug": "neubau-mehrfamilienhaus",
+      "title": "Neubau Mehrfamilienhaus",
+      "url": "https://lovinoelektro.ch/neubau-mehrfamilienhaus/",
+      "date": "2022-05-05T21:31:15",
+      "modified": "2022-07-18T12:27:58",
+      "categories": [
+        "Neubau"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-02.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-05.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-06.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1794,
+      "slug": "led-beleuchtung-rgb-garage",
+      "title": "LED Beleuchtung RGB Garage",
+      "url": "https://lovinoelektro.ch/led-beleuchtung-rgb-garage/",
+      "date": "2022-05-05T21:26:35",
+      "modified": "2022-07-18T12:31:15",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett-mit-Auto.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett-mit-Auto.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Blau.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1784,
+      "slug": "led-beleuchtung-dachgeschoss-greuter-leuchten",
+      "title": "LED Beleuchtung Dachgeschoss (Greuter Leuchten)",
+      "url": "https://lovinoelektro.ch/led-beleuchtung-dachgeschoss-greuter-leuchten/",
+      "date": "2022-05-05T21:22:31",
+      "modified": "2022-07-18T12:32:54",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-03.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-0.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1765,
+      "slug": "ersetzen-verteilungen-privat-und-industrie",
+      "title": "Ersetzen Verteilungen Privat und Industrie",
+      "url": "https://lovinoelektro.ch/ersetzen-verteilungen-privat-und-industrie/",
+      "date": "2022-05-05T21:17:15",
+      "modified": "2022-07-18T12:34:18",
+      "categories": [
+        "Sanierungen",
+        "Sicherheit"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-09.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-05.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-06.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-07.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-08.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-09.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-10.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-11.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-12.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-13.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1755,
+      "slug": "autoladestationen-2",
+      "title": "EFH mit japanischem Garten (Greuter Leuchten und Staub Designlight)",
+      "url": "https://lovinoelektro.ch/autoladestationen-2/",
+      "date": "2022-05-05T21:13:37",
+      "modified": "2022-07-18T12:35:49",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-05.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-05.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1740,
+      "slug": "autoladestationen",
+      "title": "Autoladestationen",
+      "url": "https://lovinoelektro.ch/autoladestationen/",
+      "date": "2022-05-05T21:06:26",
+      "modified": "2022-07-18T12:37:08",
+      "categories": [
+        "Autoladestation"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW-2.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW.jpg"
+      ],
+      "words": 1
+    },
+    {
+      "id": 1536,
+      "slug": "videoueberwachnungs-projekte",
+      "title": "Videoüberwachungs-Projekte",
+      "url": "https://lovinoelektro.ch/videoueberwachnungs-projekte/",
+      "date": "2019-03-07T15:10:35",
+      "modified": "2022-05-05T21:10:24",
+      "categories": [
+        "Sicherheit"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_4a.png",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_1a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_2a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_3a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_4a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_5a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_6a.png"
+      ],
+      "words": 0
+    },
+    {
+      "id": 1527,
+      "slug": "legionaerspfad-koenigsfelden",
+      "title": "Legionärspfad, Königsfelden",
+      "url": "https://lovinoelektro.ch/legionaerspfad-koenigsfelden/",
+      "date": "2019-03-07T15:06:40",
+      "modified": "2019-03-08T16:30:50",
+      "categories": [
+        "Beleuchtung",
+        "Sanierungen"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_3a.png",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_1a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_2a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_3a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_4a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_5a.png"
+      ],
+      "words": 2
+    },
+    {
+      "id": 1516,
+      "slug": "wohnbaugenossenschaft-kornfeldstrasse-22-24-windisch",
+      "title": "Wohnbaugenossenschaft Kornfeldstrasse 22/24, Windisch",
+      "url": "https://lovinoelektro.ch/wohnbaugenossenschaft-kornfeldstrasse-22-24-windisch/",
+      "date": "2019-03-07T15:03:02",
+      "modified": "2019-03-08T16:30:43",
+      "categories": [
+        "Sanierungen"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_2a.png",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_1a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_2a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_2a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_1a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_1a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_3a.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_2a.png"
+      ],
+      "words": 10
+    },
+    {
+      "id": 1502,
+      "slug": "efh-muelligen",
+      "title": "EFH, Mülligen",
+      "url": "https://lovinoelektro.ch/efh-muelligen/",
+      "date": "2019-03-07T14:49:32",
+      "modified": "2019-03-08T16:30:30",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4196_1.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4194_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4196_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4198_1.jpg"
+      ],
+      "words": 5
+    },
+    {
+      "id": 1488,
+      "slug": "sanierung-buerogebaeude-windisch",
+      "title": "Sanierung Bürogebäude, Windisch",
+      "url": "https://lovinoelektro.ch/sanierung-buerogebaeude-windisch/",
+      "date": "2019-03-07T14:43:58",
+      "modified": "2019-03-08T11:15:35",
+      "categories": [
+        "Kommunikation",
+        "Sanierungen"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4628.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4061_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4627.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4628.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6092_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4632.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6096_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6095_1_1.jpg"
+      ],
+      "words": 3
+    },
+    {
+      "id": 1477,
+      "slug": "sanierung-efh-remigen",
+      "title": "Sanierung EFH, Remigen",
+      "url": "https://lovinoelektro.ch/sanierung-efh-remigen/",
+      "date": "2019-03-07T14:33:45",
+      "modified": "2019-03-08T10:34:20",
+      "categories": [
+        "Beleuchtung",
+        "Sanierungen"
+      ],
+      "featured_image": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4371_1.jpg",
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4368_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4364_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4371_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4383_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4377_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4390_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4392_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4394_1.jpg"
+      ],
+      "words": 5
+    },
+    {
+      "id": 1457,
+      "slug": "neubau-terrassenhaeuser-niederrohrdorf",
+      "title": "Neubau Terrassenhäuser, Niederrohrdorf",
+      "url": "https://lovinoelektro.ch/neubau-terrassenhaeuser-niederrohrdorf/",
+      "date": "2019-03-07T14:28:40",
+      "modified": "2019-03-08T10:34:34",
+      "categories": [
+        "Beleuchtung",
+        "Neubau"
+      ],
+      "featured_image": null,
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Ankleide.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Bewegungsmelder.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Badezimmer_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/KNX_Panel.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Gang_dunkel_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Kueche_Niederrohrdorf_1.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Lampe_Gang.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_1.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_2.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_3.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_4.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_5.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Schalter_gross.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_6.png",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Schalter_normal.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/Sky_1.jpg"
+      ],
+      "words": 3
+    },
+    {
+      "id": 1449,
+      "slug": "neubau-efh-langnau-am-albis",
+      "title": "Neubau EFH, Langnau am Albis",
+      "url": "https://lovinoelektro.ch/neubau-efh-langnau-am-albis/",
+      "date": "2019-03-07T13:59:41",
+      "modified": "2019-03-08T10:34:41",
+      "categories": [
+        "Beleuchtung",
+        "Neubau"
+      ],
+      "featured_image": null,
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_01.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_02.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_03.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_05.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_04.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_06.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_07.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_10.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_08.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/LangnauAlbis_web_09.jpg"
+      ],
+      "words": 3
+    },
+    {
+      "id": 204,
+      "slug": "efh-oberrohrdorf",
+      "title": "EFH, Oberrohrdorf",
+      "url": "https://lovinoelektro.ch/efh-oberrohrdorf/",
+      "date": "2018-08-24T12:29:09",
+      "modified": "2019-03-08T10:34:45",
+      "categories": [
+        "Beleuchtung"
+      ],
+      "featured_image": null,
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2018/08/efh_oberrohrdorf_160925_108-HDR.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2018/08/efh_oberrohrdorf_160925_262-HDR.jpg"
+      ],
+      "words": 9
+    },
+    {
+      "id": 190,
+      "slug": "raiffeisen-bank-windisch",
+      "title": "Raiffeisen Bank, Windisch",
+      "url": "https://lovinoelektro.ch/raiffeisen-bank-windisch/",
+      "date": "2018-08-24T12:01:51",
+      "modified": "2019-03-08T10:34:50",
+      "categories": [
+        "Neubau"
+      ],
+      "featured_image": null,
+      "images": [
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_02a.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_12.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_19_2.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_45.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_22.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_53.jpg",
+        "https://lovinoelektro.ch/wp-content/uploads/2019/03/RAIFFEISENBANK_Wasserschloss_Windisch_Umbau_49.jpg"
+      ],
+      "words": 15
+    }
+  ],
+  "media_count": 99,
+  "media": [
+    {
+      "id": 1967,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2025/08/Mert-Guer.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "id": 1938,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2023/04/PHP_Logo.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 519,
+      "h": 234
+    },
+    {
+      "id": 1934,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_12_2023-03-10-10-09-20_450e123c.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": null,
+      "h": null
+    },
+    {
+      "id": 1848,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_320_2022-07-08-12-57-34_51cb7f51.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": null,
+      "h": null
+    },
+    {
+      "id": 1828,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1827,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1826,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Zentral-Notlichtsystem-01.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1820,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-05.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1819,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-04.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1818,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1817,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1816,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Spezial-Anfertigung-Holz-Krohnleuchter-01.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1809,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-06.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1808,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-05.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1807,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-04.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1806,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1805,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1804,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Neubau-Mehrfamilienhaus-mit-Lovino-Elektro-01.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1797,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1796,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Violett-mit-Auto.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1795,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-RGB-Garage-Blau.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1789,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-04.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1788,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1787,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1786,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/LED-Beleuchtung-Dachgeschoss-Greuter-Leuchten-0.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1779,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-13.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1778,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-12.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1777,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-11.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1776,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-10.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1775,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-09.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1774,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-08.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1773,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-07.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1772,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-06.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1771,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-05.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1770,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-04.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1769,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1768,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1767,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Ersetzen-von-Verteilungen-durch-Lovino-Elektro-01.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1073,
+      "h": 1200
+    },
+    {
+      "id": 1760,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-05.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1759,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-04.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1758,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-03.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1757,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-02.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1756,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Haus-mit-japanischem-Garten-Greuter-Leuchten-und-Staub-Designlight-01.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "id": 1746,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1745,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/05/Auto-Ladestation-ABB-11KW-2.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 900,
+      "h": 1200
+    },
+    {
+      "id": 1720,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/03/Menini-Patrizio.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 500,
+      "h": 500
+    },
+    {
+      "id": 1719,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/03/Emerllahu-Erion.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 500,
+      "h": 500
+    },
+    {
+      "id": 1718,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2022/03/Menini-Patrizio-scaled.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 2560,
+      "h": 1707
+    },
+    {
+      "id": 1595,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/cropped-lovino_favicon.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": 1594,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/lovino_favicon.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": 1586,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/slide_05_schalter_montage.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1140,
+      "h": 400
+    },
+    {
+      "id": 1579,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/slide_02_planung.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1140,
+      "h": 400
+    },
+    {
+      "id": 1577,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/slide_04_tableau.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1140,
+      "h": 400
+    },
+    {
+      "id": 1576,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/slide_03_lieferwagen.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 1140,
+      "h": 400
+    },
+    {
+      "id": 1574,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/slide_01_claim_u_maennchen.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 1141,
+      "h": 401
+    },
+    {
+      "id": 1550,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/daniele_lovino_500_rund_portrait.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 500,
+      "h": 500
+    },
+    {
+      "id": 1543,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_6a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1542,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_5a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1541,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_4a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 424
+    },
+    {
+      "id": 1540,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_3a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1539,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_2a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1538,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Videoueberwachung_1a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1533,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_5a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1532,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_4a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1531,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_3a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 424
+    },
+    {
+      "id": 1530,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_2a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1529,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Legionaerspfad_1a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 424,
+      "h": 565
+    },
+    {
+      "id": 1524,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_2a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 424
+    },
+    {
+      "id": 1523,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_Technik_1a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 424
+    },
+    {
+      "id": 1522,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_3a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 377
+    },
+    {
+      "id": 1521,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_2a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 377
+    },
+    {
+      "id": 1520,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_KG_1a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 377
+    },
+    {
+      "id": 1519,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_2a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 425
+    },
+    {
+      "id": 1518,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/WBG_1a.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 418
+    },
+    {
+      "id": 1506,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4198_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1505,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4196_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1504,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4194_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1497,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4394_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1496,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4392_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 432
+    },
+    {
+      "id": 1495,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4390_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 576,
+      "h": 768
+    },
+    {
+      "id": 1494,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4383_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 432
+    },
+    {
+      "id": 1493,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4377_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1492,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4371_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 432
+    },
+    {
+      "id": 1491,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4368_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1490,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4364_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1485,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6096_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 576
+    },
+    {
+      "id": 1484,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6095_1_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 750,
+      "h": 528
+    },
+    {
+      "id": 1483,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/IMG_6092_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 576,
+      "h": 768
+    },
+    {
+      "id": 1482,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4632.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 432
+    },
+    {
+      "id": 1481,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4628.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 768,
+      "h": 432
+    },
+    {
+      "id": 1480,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4627.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1479,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/DSCF4061_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 432,
+      "h": 768
+    },
+    {
+      "id": 1474,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Sky_1.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "id": 1473,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Schalter_normal.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "id": 1472,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Schalter_gross.jpg",
+      "mime": "image/jpeg",
+      "alt": "",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "id": 1471,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_6.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 376,
+      "h": 564
+    },
+    {
+      "id": 1470,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_5.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 376
+    },
+    {
+      "id": 1469,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_4.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 565,
+      "h": 377
+    },
+    {
+      "id": 1468,
+      "url": "https://lovinoelektro.ch/wp-content/uploads/2019/03/Niederrohrdorf_3.png",
+      "mime": "image/png",
+      "alt": "",
+      "w": 377,
+      "h": 565
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+/* =========================================================
+   Lovino Elektro – Design Tokens v0.1 (Entwurf)
+   Basis: bestehende Marke (Logo-Orange #FF4D00, Logo-Grau #666,
+   Barlow aus der alten Seite), geschärft für Kontrast und Lesbarkeit.
+   Produktiv: Schriften selbst hosten (DSG, keine Google-Anfrage).
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,600;0,700;1,700&family=Barlow:wght@400;500;600&display=swap');
+
+:root {
+  /* Farbe – Marke */
+  --orange: #FF4D00;          /* Logo-Orange: Flächen, Icons, Akzente. Weisse Schrift nur ab 24px fett (3.3:1) */
+  --orange-ink: #C93C00;      /* Orange für Text, Links, Buttons mit weisser Schrift (5.1:1 auf Weiss) */
+  --orange-soft: #FFE9DF;     /* Hinterlegung für Hinweise */
+  --grey-logo: #666666;       /* Logo-Grau: Sekundärtext, Linien auf dunkel */
+
+  /* Farbe – Neutral */
+  --ink: #1D1E20;             /* Haupttext, dunkle Flächen (17:1) */
+  --ink-2: #4A4C50;           /* Sekundärtext (8.6:1) */
+  --line: #DADBD7;            /* Trennlinien */
+  --surface: #F3F3F0;         /* helle Bänder */
+  --white: #FFFFFF;
+  --night: #141516;           /* dunkle Bänder (Alarm, Footer) */
+
+  /* Farbe – Status (nur funktional) */
+  --ok: #1E7F4F;
+  --alert: #C4161C;           /* echte Störung / Notfall – sparsam */
+
+  /* Typografie */
+  --font-display: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif;
+  --font-text: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  --fs-hero: clamp(2.5rem, 5.2vw, 4.25rem);   /* 40–68px, nur Startseite */
+  --fs-h1: clamp(2rem, 3.6vw, 3.25rem);       /* 32–52px */
+  --fs-h2: clamp(1.625rem, 2.6vw, 2.25rem);   /* 26–36px */
+  --fs-h3: 1.375rem;                          /* 22px */
+  --fs-body: 1.0625rem;                       /* 17px */
+  --fs-small: 0.875rem;                       /* 14px */
+  --lh-tight: 1.05;
+  --lh-body: 1.6;
+
+  /* Raster & Abstände (8er-System) */
+  --s-1: 4px; --s-2: 8px; --s-3: 16px; --s-4: 24px; --s-5: 32px; --s-6: 48px; --s-7: 64px; --s-8: 96px;
+  --container: 1240px;
+  --gutter: max(5vw, 16px);
+
+  /* Form */
+  --radius: 4px;              /* kantig wie die Logo-Lettern */
+  --radius-lg: 10px;
+  --skew: -8deg;              /* Neigung der Logo-Schrift, für Akzentbalken/Badges */
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.08);
+  --focus: 0 0 0 3px var(--white), 0 0 0 6px var(--orange-ink);
+
+  /* Bewegung */
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --dur: 180ms;
+}
+
+/* Basis */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 var(--fs-body)/var(--lh-body) var(--font-text); color: var(--ink); background: var(--white); overflow-x: clip; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: var(--lh-tight); letter-spacing: -0.01em; margin: 0 0 var(--s-3); text-wrap: balance; }
+h1 { font-size: var(--fs-h1); } h2 { font-size: var(--fs-h2); } h3 { font-size: var(--fs-h3); line-height: 1.15; }
+p { margin: 0 0 var(--s-3); max-width: 68ch; }
+a { color: var(--orange-ink); text-underline-offset: 3px; }
+:focus-visible { outline: none; box-shadow: var(--focus); border-radius: var(--radius); }
+.container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.band { padding-block: clamp(48px, 7vw, 96px); }
+
+/* Komponenten */
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: var(--radius); border: 2px solid transparent; font: 600 1rem/1 var(--font-text); text-decoration: none; cursor: pointer; transition: background var(--dur) var(--ease), transform var(--dur) var(--ease); }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--orange-ink); color: var(--white); }
+.btn-primary:hover { background: #A93200; }
+.btn-secondary { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn-secondary:hover { background: var(--ink); color: var(--white); }
+.btn-ghost-light { background: transparent; color: var(--white); border-color: rgba(255,255,255,.6); }
+.btn-ghost-light:hover { background: var(--white); color: var(--ink); }
+.tel { font-family: var(--font-display); font-weight: 700; white-space: nowrap; }
+.tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--surface); color: var(--ink-2); font-size: var(--fs-small); font-weight: 500; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; font-size: 0.9375rem; }
+.field input, .field select, .field textarea { font: 400 16px/1.4 var(--font-text); padding: 12px 14px; border: 1.5px solid #9A9C98; border-radius: var(--radius); background: var(--white); color: var(--ink); min-height: 48px; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--orange-ink); outline: none; box-shadow: 0 0 0 3px var(--orange-soft); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

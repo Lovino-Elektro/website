@@ -1,0 +1,5 @@
+# Alle Suchmaschinen und KI-Crawler sind erlaubt.
+User-agent: *
+Allow: /
+
+Sitemap: https://lovinoelektro.ch/sitemap.xml

@@ -1,0 +1,32 @@
+alt,neu,status,notiz,bereich_neu
+/,/,200,Start bleibt,
+/impressum/,/impressum/,200,bleibt,
+/datenschutzerklaerung/,/datenschutz/,301,neu nach revDSG,
+/category/autoladestation/,/umbau/e-mobilitaet/,301,Kategorie,
+/category/beleuchtung/,/umbau/beleuchtung/,301,Kategorie,
+/category/kommunikation/,/weitere-leistungen/,301,Kategorie,
+/category/neubau/,/weitere-leistungen/,301,Kategorie,
+/category/sanierungen/,/umbau/,301,Kategorie,
+/category/sicherheit/,/alarm/,301,Kategorie,
+/category/uncategorized/,/referenzen/,301,Kategorie,
+/spezial-anfertigung-holz-krohnleuchter-2/,/referenzen/zentrales-notlichtsystem/,301,Zentral Notlichtsystem,Alarm
+/spezial-anfertigung-holz-krohnleuchter/,/referenzen/holz-kronleuchter-spezialanfertigung/,301,Spezial Anfertigung Holz-Krohnleuchter,Umbau
+/neubau-mehrfamilienhaus/,/referenzen/neubau-mehrfamilienhaus/,301,Neubau Mehrfamilienhaus,Neubau
+/led-beleuchtung-rgb-garage/,/referenzen/led-beleuchtung-rgb-garage/,301,LED Beleuchtung RGB Garage,Umbau
+/led-beleuchtung-dachgeschoss-greuter-leuchten/,/referenzen/led-beleuchtung-dachgeschoss/,301,LED Beleuchtung Dachgeschoss (Greuter Leuchten),Umbau
+/ersetzen-verteilungen-privat-und-industrie/,/referenzen/verteilungen-ersetzen/,301,Ersetzen Verteilungen Privat und Industrie,Umbau
+/autoladestationen-2/,/referenzen/efh-japanischer-garten-beleuchtung/,301,EFH mit japanischem Garten (Greuter Leuchten und Staub Designlight),Umbau
+/autoladestationen/,/referenzen/ladestationen/,301,Autoladestationen,Umbau
+/videoueberwachnungs-projekte/,/referenzen/videoueberwachung/,301,Videoüberwachungs-Projekte,Alarm
+/legionaerspfad-koenigsfelden/,/referenzen/legionaerspfad-koenigsfelden/,301,"Legionärspfad, Königsfelden",Umbau
+/wohnbaugenossenschaft-kornfeldstrasse-22-24-windisch/,/referenzen/wohnbaugenossenschaft-kornfeldstrasse-windisch/,301,"Wohnbaugenossenschaft Kornfeldstrasse 22/24, Windisch",Umbau
+/efh-muelligen/,/referenzen/efh-muelligen/,301,"EFH, Mülligen",Umbau
+/sanierung-buerogebaeude-windisch/,/referenzen/sanierung-buerogebaeude-windisch/,301,"Sanierung Bürogebäude, Windisch",Umbau
+/sanierung-efh-remigen/,/referenzen/sanierung-efh-remigen/,301,"Sanierung EFH, Remigen",Umbau
+/neubau-terrassenhaeuser-niederrohrdorf/,/referenzen/neubau-terrassenhaeuser-niederrohrdorf/,301,"Neubau Terrassenhäuser, Niederrohrdorf",Neubau
+/neubau-efh-langnau-am-albis/,/referenzen/neubau-efh-langnau-am-albis/,301,"Neubau EFH, Langnau am Albis",Neubau
+/efh-oberrohrdorf/,/referenzen/efh-oberrohrdorf/,301,"EFH, Oberrohrdorf",Umbau
+/raiffeisen-bank-windisch/,/referenzen/raiffeisen-bank-windisch/,301,"Raiffeisen Bank, Windisch",Neubau
+/wp-content/uploads/2019/03/Stelleninserat_LovinoElektro_2019.pdf,/karriere/,301,altes PDF,
+/feed/,/,301,RSS,
+/author/*,/ueber-uns/,301,Autor,

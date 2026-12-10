@@ -1,0 +1,51 @@
+{
+ "bannerVisible": true,
+ "googleBeforeConsent": 0,
+ "dialogOpen": true,
+ "preselected": "Alarm",
+ "focusInDialog": "f-name",
+ "axeDialog": [],
+ "summaryShown": true,
+ "summaryItems": 3,
+ "invalidFields": [
+  "f-name",
+  "f-tel",
+  "f-msg"
+ ],
+ "axeErrors": [],
+ "summaryHiddenAfterFix": true,
+ "dialogOpenAfterDrag": true,
+ "busyLabel": "E-Mail wird vorbereitet …",
+ "doubleEnter": {
+  "submits": 2,
+  "versendet": 1
+ },
+ "focusOnDoneTitle": "done-title",
+ "doneShown": true,
+ "inputsKept": "Test Person",
+ "dialogClosed": true,
+ "focusReturned": "svc",
+ "formResetAfterSuccess": true,
+ "teamPrevDisabledAtStart": true,
+ "filterAlarm": {
+  "count": "2 Projekte",
+  "visible": 2,
+  "pressed": "true"
+ },
+ "teamScrolled": true,
+ "videoMsg": "Das Video folgt in Kürze.",
+ "bannerAfterDeny": false,
+ "googleAfterDeny": 0,
+ "bannerReopened": true,
+ "googleAfterAccept": 1,
+ "mobileMenu": {
+  "expanded": "true",
+  "visible": true
+ },
+ "menuFocusFirstLink": "#service",
+ "menuEsc": "false",
+ "mbarVisible": true,
+ "errors": [
+  "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+ ]
+}
