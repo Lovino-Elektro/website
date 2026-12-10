@@ -62,3 +62,4 @@ Stand: 10.12.2026 · Wird bei jeder Abnahme gegen die Seite geprüft. Status: �
 | Zahlen | 🟡 | Werte für Mitarbeitende, Fahrzeuge und Lernende fehlen |
 | NAP-Konsistenz | ✅ | Telefon, Adressen und E-Mail gleich in HTML, JSON-LD und llms.txt [gemessen] |
 | Themen-Cluster mit Unterseiten | ⬜ | Mockup ist die Startseite; Unterseiten nach Freigabe |
+| Impressum, Datenschutz | ✅ | Eigene Seiten; Datenschutz als Entwurf zur rechtlichen Prüfung, axe 0 [gemessen] |
