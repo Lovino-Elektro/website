@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovino Elektro GmbH – Elektriker in Windisch und Niederrohrdorf | Prototyp V3</title>
+<meta name="description" content="Familienbetrieb seit 1988: Service, Umbau und Alarm für Privat- und Geschäftskunden in Windisch, Brugg und Niederrohrdorf.">
+<link rel="stylesheet" href="../assets/tokens.css">
+<style>
+/* ---------- V3 «Familienbetrieb persönlich» ---------- */
+body { font-size: 1.0625rem; } [hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--ink); color: var(--white); padding: 12px 16px; border-radius: var(--radius); }
+.skip:focus { top: 8px; }
+.ico { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bar { display: block; width: 72px; height: 10px; background: var(--orange); transform: skewX(var(--skew)); margin-block: var(--s-3); }
+.bar.sm { width: 36px; height: 6px; margin: 0; display: inline-block; }
+.eyebrow { display: flex; align-items: center; gap: 12px; font: 600 0.9375rem/1.2 var(--font-text); letter-spacing: .06em; text-transform: uppercase; color: var(--orange-ink); margin: 0 0 var(--s-3); }
+.dark .eyebrow, .on-ink .eyebrow { color: var(--white); }
+.ph { background: var(--orange-soft); color: var(--ink); border: 1px dashed var(--orange-ink); border-radius: var(--radius); padding: 1px 8px; font-size: .9em; white-space: normal; }
+.lead { font-size: 1.25rem; line-height: 1.5; color: var(--ink-2); }
+.dark { background: var(--night); color: var(--white); }
+.dark .lead, .dark p { color: rgba(255,255,255,.82); }
+.dark a:not(.btn) { color: #FFB694; }
+.surface { background: var(--surface); }
+.avatar { border-radius: 50%; object-fit: cover; aspect-ratio: 1; background: var(--surface); flex: none; }
+h2.big { font-size: clamp(2.25rem, 5.4vw, 4rem); line-height: 1; }
+
+/* Header */
+.hdr { position: sticky; top: 0; z-index: 50; background: var(--white); border-bottom: 1px solid var(--line); }
+.hdr-in { display: flex; align-items: center; gap: 12px; height: 72px; }
+.logo { display: block; margin-right: auto; border-radius: var(--radius); }
+.logo img { height: 36px; width: auto; }
+.nav { display: none; position: fixed; inset: 72px 0 auto 0; background: var(--white); padding: 8px var(--gutter) 24px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); max-height: calc(100vh - 72px); overflow: auto; }
+.nav.open { display: block; }
+.nav a { display: flex; align-items: center; min-height: 52px; font: 600 1.25rem var(--font-display); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.nav a:hover { color: var(--orange-ink); }
+.nav .btn { margin-top: 16px; justify-content: center; color: var(--white); font: 600 1rem var(--font-text); border-bottom: 2px solid transparent; }
+.nav .btn:hover { color: var(--white); }
+.hdr-tel { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 44px; justify-content: center; color: var(--ink); text-decoration: none; font-size: 1.125rem; border-radius: var(--radius); }
+.hdr-tel span { display: none; }
+.hdr .btn-hdr { min-height: 44px; padding: 10px 14px; font-size: .9375rem; }
+.burger { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 2px solid var(--ink); border-radius: var(--radius); color: var(--ink); cursor: pointer; }
+.burger .x { display: none; } .burger[aria-expanded="true"] .x { display: block; } .burger[aria-expanded="true"] .m { display: none; }
+@media (min-width: 640px) { .hdr-tel span { display: inline; } .hdr .btn-hdr { padding: 12px 22px; font-size: 1rem; } }
+@media (min-width: 1100px) {
+  .burger { display: none; }
+  .nav { display: flex; gap: 4px; position: static; padding: 0; border: 0; box-shadow: none; max-height: none; overflow: visible; background: none; }
+  .nav a { min-height: 44px; padding: 0 12px; font-size: 1.125rem; border: 0; }
+  .nav .btn-m { display: none; }
+}
+@media (max-width: 1099px) { .nav .btn-m { display: flex; } }
+
+/* Hero */
+.hero { padding-top: clamp(28px, 5vw, 64px); }
+.hero-top { display: grid; gap: var(--s-4); align-items: end; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 5.25rem); line-height: .98; letter-spacing: -.015em; margin: 0; }
+.hero h1 em { font-style: normal; color: var(--orange-ink); }
+.hero-side .lead { margin-bottom: var(--s-4); }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-media { position: relative; max-width: 1200px; margin: var(--s-5) 0 0; }
+.hero-media > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: 16% 50%; border-radius: var(--radius-lg); }
+.hero-media { margin-bottom: 28px; }
+.quote { position: relative; background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: var(--s-4); margin: -40px 16px 0; }
+.quote::before { content: ""; position: absolute; inset: 12px -4px -8px 8px; background: var(--orange); transform: skewX(var(--skew)); border-radius: var(--radius); z-index: -1; }
+.quote blockquote { margin: 0 0 var(--s-3); font: 600 1.375rem/1.25 var(--font-display); }
+.quote blockquote p { max-width: none; margin: 0; }
+.quote .who { display: flex; gap: 14px; align-items: center; }
+.quote .who img { width: 72px; }
+.quote .who strong { display: block; font: 700 1.25rem/1.1 var(--font-display); }
+.quote .who small { display: block; color: var(--ink-2); font-size: .875rem; line-height: 1.35; }
+.quote .tel-big { display: inline-flex; align-items: center; gap: 10px; margin-top: var(--s-3); min-height: 48px; font-size: 1.75rem; color: var(--orange-ink); text-decoration: none; }
+.quote .ph { display: inline-block; margin-top: 8px; font-size: .8125rem; }
+@media (min-width: 900px) {
+  .hero-top { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--s-7); }
+  .hero-media > img { aspect-ratio: 2.7/1; object-position: 20% 40%; }
+  .hero-media { margin-bottom: 130px; }
+  .quote::before { inset: 14px -10px -10px 14px; }
+  .quote { position: absolute; right: 32px; bottom: -86px; width: min(470px, 46%); margin: 0; padding: var(--s-5); }
+}
+
+/* Vertrauensleiste */
+.trust { background: var(--ink); color: var(--white); padding-block: var(--s-4); }
+.trust ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px var(--s-4); font-size: .9375rem; line-height: 1.3; }
+.trust li { display: flex; gap: 10px; align-items: flex-start; }
+.trust li .bar { margin-top: 5px; }
+.trust strong { display: block; font: 700 1rem/1.15 var(--font-display); }
+@media (min-width: 900px) { .trust ul { grid-template-columns: repeat(6, auto); justify-content: space-between; } }
+
+/* Kapitel */
+.chapter { padding-block: clamp(56px, 8vw, 120px); }
+.ch-grid { display: grid; gap: var(--s-6); align-items: start; }
+.ch-title { font-size: clamp(3.5rem, 12vw, 8.5rem); line-height: .9; letter-spacing: -.02em; margin: 0; }
+.ch-sub { line-height: 1.15; font-weight: 700; font-family: var(--font-display); font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 0 0 var(--s-3); }
+.svc { list-style: none; margin: var(--s-4) 0; padding: 0; border-top: 1px solid var(--line); }
+.dark .svc, .dark .svc li { border-color: rgba(255,255,255,.25); }
+.svc li { display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.svc .bar { grid-row: span 2; margin-top: 9px; width: 24px; height: 6px; }
+.svc strong { font: 700 1.3125rem/1.2 var(--font-display); }
+.svc span { color: var(--ink-2); }
+.dark .svc span { color: rgba(255,255,255,.78); }
+.ch-fig { position: relative; margin: 0; }
+.ch-fig > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-lg); }
+.ch-fig .inset { position: absolute; right: -8px; top: -20px; width: 28%; aspect-ratio: 3/4; object-fit: cover; border: 5px solid var(--white); border-radius: var(--radius); box-shadow: var(--shadow); }
+.surface .ch-fig .inset { border-color: var(--surface); } .dark .ch-fig .inset { border-color: var(--night); }
+.ch-fig figcaption { font-size: var(--fs-small); color: var(--ink-2); margin-top: 10px; }
+.dark .ch-fig figcaption { color: rgba(255,255,255,.75); }
+.owner { display: flex; gap: 16px; align-items: center; background: var(--white); color: var(--ink); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 18px 20px; margin: -36px 12px 0; position: relative; }
+.owner img { width: 84px; }
+.owner small { display: block; font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--orange-ink); }
+.owner strong { display: block; font: 700 1.375rem/1.1 var(--font-display); margin: 2px 0; }
+.owner span { display: block; font-size: .9375rem; line-height: 1.35; color: var(--ink-2); }
+.dark .owner p, .owner p { color: var(--ink-2); font-size: .9375rem; margin: 6px 0 0; line-height: 1.4; }
+.note { font-size: var(--fs-small); color: var(--ink-2); margin-top: var(--s-3); }
+@media (min-width: 960px) {
+  .ch-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--s-7); align-items: center; }
+  .ch-grid.rev .ch-fig { order: -1; }
+  .ch-fig > img { aspect-ratio: 5/4; }
+  .owner { position: absolute; bottom: -44px; left: 28px; right: auto; width: min(420px, 85%); margin: 0; }
+  .ch-grid.rev .owner { left: auto; right: 28px; }
+  .ch-fig { margin-bottom: 56px; }
+}
+
+/* Geschichte */
+.timeline { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-5); }
+.timeline li { position: relative; padding-left: 28px; border-left: 3px solid var(--ink); }
+.timeline li::before { content: ""; position: absolute; left: -9px; top: 10px; width: 15px; height: 28px; background: var(--orange); transform: skewX(var(--skew)); }
+.timeline .yr { display: block; font: 700 clamp(3.5rem, 9vw, 6.5rem)/.9 var(--font-display); letter-spacing: -.02em; margin-bottom: 8px; }
+.timeline p { margin: 0; }
+@media (min-width: 860px) {
+  .timeline { grid-template-columns: repeat(3, 1fr); gap: var(--s-6); }
+  .timeline li { border-left: 0; border-top: 3px solid var(--ink); padding: 40px 0 0; }
+  .timeline li::before { left: 0; top: -15px; }
+}
+.hist-head { display: grid; gap: var(--s-4); }
+@media (min-width: 860px) { .hist-head { grid-template-columns: 1fr 1fr; gap: var(--s-7); align-items: end; } }
+
+/* Mosaik */
+.mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 170px; grid-auto-flow: dense; gap: 10px; margin-top: var(--s-5); }
+.mosaic figure { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius); background: var(--ink); }
+.mosaic img { width: 100%; height: 100%; object-fit: cover; transition: transform 400ms var(--ease); }
+.mosaic figure:hover img { transform: scale(1.04); }
+.mosaic figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 12px 10px; background: linear-gradient(transparent, rgba(20,21,22,.88)); color: var(--white); font: 600 .9375rem/1.2 var(--font-text); }
+.mosaic figcaption small { display: block; font-weight: 500; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; margin-bottom: 2px; }
+.mosaic .w { grid-column: span 2; } .mosaic .t { grid-row: span 2; }
+@media (min-width: 900px) { .mosaic { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 210px; gap: 12px; } .mosaic figcaption { font-size: 1rem; padding-inline: 16px; } }
+.sec-head { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); justify-content: space-between; align-items: end; }
+.sec-head > div { max-width: 640px; }
+
+/* Team */
+.team { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5) var(--s-3); }
+.team li { display: flex; flex-direction: column; gap: 4px; }
+.team img { width: 100%; max-width: 200px; margin-bottom: 8px; }
+.team strong { font: 700 1.375rem/1.1 var(--font-display); }
+.team .role { font-weight: 600; font-size: .9375rem; line-height: 1.3; color: var(--orange-ink); }
+.team p { font-size: .9375rem; line-height: 1.45; color: var(--ink-2); margin: 4px 0 0; }
+@media (min-width: 900px) { .team { grid-template-columns: repeat(5, 1fr); gap: var(--s-4); } }
+@media (min-width: 900px) { .team li:nth-child(even) { margin-top: 28px; } }
+
+/* Karriere */
+.career { background: var(--orange-soft); }
+.career-grid { display: grid; gap: var(--s-6); }
+.lehr { display: grid; gap: 12px; margin: var(--s-4) 0; }
+.lehr article { background: var(--white); border-radius: var(--radius-lg); padding: 20px 22px; border-left: 8px solid var(--orange); }
+.lehr h3 { margin: 0 0 4px; }
+.lehr p { margin: 0; color: var(--ink-2); }
+.lehr .tag { background: var(--ink); color: var(--white); margin-bottom: 8px; }
+.apprentice { display: flex; gap: 14px; align-items: center; margin-top: var(--s-4); }
+.apprentice img { width: 72px; }
+.job { background: var(--white); border-radius: var(--radius-lg); padding: var(--s-5) var(--s-4); box-shadow: var(--shadow); align-self: start; }
+.job h3 { font-size: 1.75rem; }
+.job ul { padding-left: 1.1em; margin: 0 0 var(--s-3); } .job li { margin-bottom: 6px; }
+.job h4 { font-size: 1.125rem; margin: var(--s-3) 0 8px; }
+details summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; color: var(--orange-ink); }
+@media (min-width: 960px) { .career-grid { grid-template-columns: 6fr 5fr; gap: var(--s-7); } .lehr { grid-template-columns: 1fr 1fr; } .job { padding: var(--s-5); } }
+
+/* Kontakt */
+.contact-grid { display: grid; gap: var(--s-6); margin-top: var(--s-5); }
+.form { display: grid; gap: 16px; background: var(--surface); padding: var(--s-4); border-radius: var(--radius-lg); }
+.form .row { display: grid; gap: 16px; }
+.form small { color: var(--ink-2); }
+.done { background: var(--white); border: 2px solid var(--ok); border-radius: var(--radius-lg); padding: var(--s-4); }
+.done h3 { color: var(--ok); }
+.done .ph { display: inline-block; font-weight: 600; }
+.locs { display: grid; gap: var(--s-3); align-content: start; }
+.loc { border: 1.5px solid var(--ink); border-radius: var(--radius-lg); padding: var(--s-4); display: grid; gap: 6px; position: relative; overflow: hidden; }
+.loc::after { content: ""; position: absolute; right: -14px; top: 0; width: 34px; height: 100%; background: var(--orange); transform: skewX(var(--skew)); }
+.loc h3 { margin: 0; display: flex; align-items: center; gap: 10px; }
+.loc address { font-style: normal; padding-right: 30px; }
+.loc .tel { font-size: 1.5rem; color: var(--orange-ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.loc p { margin: 0; padding-right: 30px; font-size: .9375rem; color: var(--ink-2); }
+.loc.main { background: var(--ink); color: var(--white); border-color: var(--ink); }
+.loc.main p { color: rgba(255,255,255,.85); } .loc.main .tel { color: var(--white); }
+.loc.main .ph { color: var(--ink); }
+@media (min-width: 960px) { .contact-grid { grid-template-columns: 6fr 5fr; gap: var(--s-7); } .form .row { grid-template-columns: 1fr 1fr; } .form { padding: var(--s-5); } }
+
+/* Footer */
+.ftr { background: var(--night); color: rgba(255,255,255,.82); padding-block: var(--s-7) var(--s-5); font-size: .9375rem; }
+.ftr-grid { display: grid; gap: var(--s-5); }
+.ftr img { height: 40px; width: auto; margin-bottom: var(--s-3); }
+.ftr h2 { font-size: 1rem; letter-spacing: .06em; text-transform: uppercase; color: var(--white); margin-bottom: 10px; font-family: var(--font-text); }
+.ftr ul { list-style: none; margin: 0; padding: 0; }
+.ftr a { color: var(--white); display: inline-flex; align-items: center; min-height: 44px; }
+.ftr address { font-style: normal; }
+.ftr .legal { margin-top: var(--s-6); padding-top: var(--s-4); border-top: 1px solid rgba(255,255,255,.2); display: flex; flex-wrap: wrap; gap: 0 var(--s-4); justify-content: space-between; align-items: center; }
+.ftr .legal div { display: flex; gap: var(--s-4); }
+@media (min-width: 860px) { .ftr-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
+</svg>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="hdr">
+  <div class="container hdr-in">
+    <a class="logo" href="#top" aria-label="Lovino Elektro, Startseite"><img src="../assets/img/logo-30-jahre.png" alt="Lovino Elektro" width="109" height="36"></a>
+    <nav class="nav" id="menu" aria-label="Hauptnavigation">
+      <a href="#service">Service</a><a href="#umbau">Umbau</a><a href="#alarm">Alarm</a><a href="#referenzen">Referenzen</a><a href="#ueber-uns">Über uns</a><a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary btn-m" href="#kontakt" data-anliegen="Störung">Störung melden</a>
+    </nav>
+    <a class="hdr-tel tel" href="tel:+41564502727" aria-label="Anrufen: 056 450 27 27"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>056 450 27 27</span></a>
+    <a class="btn btn-primary btn-hdr" href="#kontakt" data-anliegen="Störung">Störung melden</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü">
+      <svg class="ico m" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ico x" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h-hero">
+  <div class="container">
+    <div class="hero-top">
+      <div>
+        <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Familienbetrieb seit 1988 · Windisch</p>
+        <h1 id="h-hero">Ihr Elektriker aus der Region. <em>Persönlich.</em></h1>
+      </div>
+      <div class="hero-side">
+        <p class="lead">Service, Umbau und Alarm für Privat- und Geschäftskunden in Windisch, Brugg und Niederrohrdorf. Der Geschäftsführer packt selbst mit an.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#kontakt" data-anliegen="Störung">Störung melden</a>
+          <a class="btn btn-secondary" href="tel:+41564502727"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>056 450 27 27</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="../assets/img/hero-servicewagen.webp" alt="Servicemonteur von Lovino Elektro vor dem geöffneten Servicefahrzeug mit Material und Werkzeug" width="1140" height="400">
+      <aside class="quote" aria-label="Ansprechperson Daniele Lovino">
+        <blockquote><p>«Rufen Sie an. Ich nehme mir Zeit für Ihr Anliegen und komme bei Bedarf selbst bei Ihnen vorbei.»</p></blockquote>
+        <div class="who">
+          <img class="avatar" src="../assets/img/team-daniele.webp" alt="Daniele Lovino" width="72" height="72">
+          <div><strong>Daniele Lovino</strong><small>Geschäftsführer · Eidg. dipl. Elektroinstallateur · Sicherheitsberater EFA</small></div>
+        </div>
+        <a class="tel tel-big" href="tel:+41564502727"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>056 450 27 27</a>
+        <span class="ph">[Zitat durch Daniele Lovino freigeben]</span>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Eckdaten">
+  <div class="container">
+    <ul>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>Seit 1988</strong>Familienbetrieb</span></li>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>2 Standorte</strong>Windisch, Niederrohrdorf</span></li>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>Eidg. dipl.</strong>Elektroinstallateur</span></li>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>Sicherheitsberater EFA</strong>im Haus</span></li>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>Lehrbetrieb</strong>EFZ-Lehrstellen</span></li>
+      <li><span class="bar sm" aria-hidden="true"></span><span><strong>Houzy</strong>Geprüfter Handwerks-Partner</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Service -->
+<section class="chapter" id="service" aria-labelledby="h-service">
+  <div class="container ch-grid">
+    <div>
+      <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Bereich 1</p>
+      <h2 class="ch-title" id="h-service">Service</h2>
+      <span class="bar" aria-hidden="true"></span>
+      <p class="ch-sub">Wenn etwas ausfällt, kommen wir vorbei.</p>
+      <p class="lead">Mit unseren topausgerüsteten Servicefahrzeugen sind wir bei Störungen innert kürzester Zeit zur Stelle. Für Privat- und Geschäftskunden.</p>
+      <ul class="svc">
+        <li><span class="bar" aria-hidden="true"></span><strong>Störung beheben</strong><span>Strom weg, Sicherung fällt, Anlage ohne Funktion: Rufen Sie an oder melden Sie die Störung online.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Reparatur und Instandhaltung</strong><span>Wir warten, stellen in Stand und erweitern Ihre Elektroanlage.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Kontrollen und Sicherheitsnachweis</strong><span>Periodische Kontrolle Ihrer Installation, mit Nachweis.</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-primary" href="#kontakt" data-anliegen="Störung">Störung melden</a>
+        <a class="btn btn-secondary" href="#kontakt" data-anliegen="Kontrolle / Sicherheitsnachweis">Kontrolle anfragen</a>
+      </div>
+      <p class="note">Erreichbar Mo–Fr 07.15–12.00 und 13.00–18.00 · <a href="mailto:info@lovino-elektro.ch">info@lovino-elektro.ch</a></p>
+    </div>
+    <figure class="ch-fig">
+      <img src="../assets/img/hero-schalter.webp" style="object-position:88% 50%" alt="Servicemonteur montiert einen Schalter an der Wand" width="1140" height="400" loading="lazy">
+      <div class="owner">
+        <img class="avatar" src="../assets/img/team-daniel.webp" alt="Daniel Frei" width="84" height="84" loading="lazy">
+        <div><small>Ihr Ansprechpartner</small><strong>Daniel Frei</strong><span>Servicemonteur / Elektroprojektleiter Installation und Sicherheit</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- Umbau -->
+<section class="chapter surface" id="umbau" aria-labelledby="h-umbau">
+  <div class="container ch-grid rev">
+    <div>
+      <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Bereich 2</p>
+      <h2 class="ch-title" id="h-umbau">Umbau</h2>
+      <span class="bar" aria-hidden="true"></span>
+      <p class="ch-sub">Alte Anlage raus, zeitgemässe Technik rein.</p>
+      <p class="lead">Wir projektieren und realisieren Umbauten und Sanierungen für Privat und Industrie. Von der Planung bis zur Ausführung.</p>
+      <ul class="svc">
+        <li><span class="bar" aria-hidden="true"></span><strong>Verteilung ersetzen</strong><span>Alte Verteilung oder altes Tableau durch eine neue ersetzen.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Beleuchtung</strong><span>LED-Beleuchtung für Wohnräume, Dachgeschoss, Garage und mehr.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Ladestation für das Elektroauto</strong><span>Installation von Autoladestationen.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Sanierung</strong><span>Elektroanlagen im Bestand erneuern und erweitern.</span></li>
+      </ul>
+      <a class="btn btn-primary" href="#kontakt" data-anliegen="Umbau">Umbau anfragen <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="ch-fig">
+      <img src="../assets/img/umbau-verteilung.webp" alt="Elektroverteilung in einem Industrieraum während des Umbaus, davor eine orange Leiter" width="1200" height="900" loading="lazy">
+      <img class="inset" src="../assets/img/umbau-verteilung-neu.webp" alt="Neue Elektroverteilung mit Lovino-Beschriftung" width="1073" height="1200" loading="lazy">
+      <div class="owner">
+        <img class="avatar" src="../assets/img/team-patrizio.webp" alt="Patrizio Menini" width="84" height="84" loading="lazy">
+        <div><small>Ihr Ansprechpartner</small><strong>Patrizio Menini</strong><span>Servicemonteur / Umbau</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- Alarm -->
+<section class="chapter dark" id="alarm" aria-labelledby="h-alarm">
+  <div class="container ch-grid">
+    <div>
+      <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Bereich 3</p>
+      <h2 class="ch-title" id="h-alarm">Alarm</h2>
+      <span class="bar" aria-hidden="true"></span>
+      <p class="ch-sub">Sicherheit beginnt mit einer guten Beratung.</p>
+      <p class="lead">Daniele Lovino ist Sicherheitsberater EFA. Er schaut sich Ihr Objekt vor Ort an und sagt Ihnen, was sinnvoll ist.</p>
+      <ul class="svc">
+        <li><span class="bar" aria-hidden="true"></span><strong>Einbruchmeldeanlage</strong><span>Alarmanlagen für Wohnhaus und Betrieb.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Videoüberwachung</strong><span>Kameras planen, installieren und warten.</span></li>
+        <li><span class="bar" aria-hidden="true"></span><strong>Notlicht und Sicherheitsbeleuchtung</strong><span>Zum Beispiel als Zentral-Notlichtsystem.</span></li>
+      </ul>
+      <a class="btn btn-primary" href="#kontakt" data-anliegen="Alarm / Sicherheit">Beratung anfragen <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="ch-fig">
+      <img src="../assets/img/alarm-notlicht.webp" alt="Geöffneter Schaltschrank der Notlichtanlage mit sauber verdrahteten Klemmen" width="1200" height="900" loading="lazy">
+      <img class="inset" src="../assets/img/alarm-kamera.webp" alt="Überwachungskamera und Bewegungsmelder an einer Hausfassade" width="424" height="565" loading="lazy">
+      <div class="owner">
+        <img class="avatar" src="../assets/img/team-daniele.webp" alt="Daniele Lovino" width="84" height="84" loading="lazy">
+        <div><small>Ihr Ansprechpartner</small><strong>Daniele Lovino</strong><span>Geschäftsführer / Sicherheitsberater EFA</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- Geschichte -->
+<section class="band" id="ueber-uns" aria-labelledby="h-hist">
+  <div class="container">
+    <div class="hist-head">
+      <div>
+        <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Unsere Geschichte</p>
+        <h2 class="big" id="h-hist">Von Vater zu Sohn, seit 1988.</h2>
+      </div>
+      <p class="lead">Simone Lovino gründete den Betrieb, Christine Lovino führt seit Beginn das Rechnungswesen. Heute steht Daniele Lovino an der Front. Die guten regionalen Kontakte sind geblieben.</p>
+    </div>
+    <ol class="timeline">
+      <li><span class="yr">1988</span><p><strong>Gründung.</strong> Simone Lovino gründet Lovino Elektro.</p></li>
+      <li><span class="yr">2001</span><p><strong>Eintritt.</strong> Daniele Lovino steigt in den Familienbetrieb ein.</p></li>
+      <li><span class="yr">2011</span><p><strong>Geschäftsführung.</strong> Daniele Lovino übernimmt die Geschäftsführung und ist seither beim Kunden vor Ort.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Referenzen -->
+<section class="band surface" id="referenzen" aria-labelledby="h-ref">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Referenzen</p>
+        <h2 class="big" id="h-ref">Unsere Arbeiten sprechen für sich.</h2>
+      </div>
+      <a class="btn btn-secondary" href="#">Alle Referenzen <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="mosaic">
+      <figure class="w"><img src="../assets/img/ref-neubau-mfh.webp" alt="Blaue Leerrohre und Armierung auf der Baustelle eines Mehrfamilienhauses" width="1200" height="900" loading="lazy"><figcaption><small>Neubau</small>Neubau Mehrfamilienhaus</figcaption></figure>
+      <figure class="t"><img src="../assets/img/ref-garage-rgb.webp" alt="Garage mit violetter LED-Beleuchtung und Auto" width="900" height="1200" loading="lazy"><figcaption><small>Beleuchtung</small>LED-Beleuchtung RGB Garage</figcaption></figure>
+      <figure class="t"><img src="../assets/img/ref-ladestation.webp" alt="Weisse Wandladestation für Elektroautos mit eingestecktem Kabel" width="900" height="1200" loading="lazy"><figcaption><small>Umbau</small>Autoladestationen</figcaption></figure>
+      <figure><img src="../assets/img/ref-dachgeschoss.webp" alt="Holzbalken und LED-Beleuchtung im Dachgeschoss" width="1200" height="900" loading="lazy"><figcaption><small>Beleuchtung</small>LED-Beleuchtung Dachgeschoss</figcaption></figure>
+      <figure><img src="../assets/img/ref-japangarten.webp" alt="Beleuchtete japanische Steinlaterne im Garten eines Einfamilienhauses" width="1200" height="900" loading="lazy"><figcaption><small>Beleuchtung</small>EFH mit japanischem Garten</figcaption></figure>
+      <figure><img src="../assets/img/ref-legionaerspfad.webp" alt="Historisches Gewölbe mit Holzdachstuhl am Legionärspfad" width="565" height="424" loading="lazy"><figcaption><small>Beleuchtung</small>Legionärspfad, Königsfelden</figcaption></figure>
+      <figure><img src="../assets/img/ref-wbg-technik.webp" alt="Wand mit Stromzählern und Verteilung im Technikraum" width="565" height="424" loading="lazy"><figcaption><small>Sanierung</small>Wohnbaugenossenschaft Kornfeldstrasse, Windisch</figcaption></figure>
+      <figure><img src="../assets/img/alarm-kamera-2.webp" alt="Dome-Kamera an einer hellen Hauswand" width="424" height="565" loading="lazy"><figcaption><small>Alarm</small>Videoüberwachungs-Projekte</figcaption></figure>
+      <figure><img src="../assets/img/umbau-verteilung-neu.webp" alt="Neue Elektroverteilung mit Lovino-Beschriftung" width="1073" height="1200" loading="lazy"><figcaption><small>Umbau</small>Ersetzen Verteilungen Privat und Industrie</figcaption></figure>
+    </div>
+    <p class="note">Weitere Leistungen: Neubau, Kommunikation und Netzwerk, Gebäudeautomation. <a href="#kontakt" data-anliegen="Weitere Leistungen">Fragen Sie uns.</a></p>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="band" aria-labelledby="h-team">
+  <div class="container">
+    <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Das Lovino Team</p>
+    <h2 class="big" id="h-team">Hinter jeder Arbeit stehen Menschen.</h2>
+    <p class="lead">Spezialisten, die ihr Handwerk verstehen und Sie persönlich betreuen.</p>
+    <ul class="team">
+      <li><img class="avatar" src="../assets/img/team-daniele.webp" alt="Daniele Lovino" width="200" height="200" loading="lazy"><strong>Daniele Lovino</strong><span class="role">Geschäftsführer</span><p>Eidg. dipl. Elektroinstallateur, Sicherheitsberater EFA, Projektleiter EFA.</p></li>
+      <li><img class="avatar" src="../assets/img/team-simone.webp" alt="Simone Lovino" width="200" height="200" loading="lazy"><strong>Simone Lovino</strong><span class="role">Gründer / Inhaber</span><p>Zieht seit 1988 die Fäden im Hintergrund.</p></li>
+      <li><img class="avatar" src="../assets/img/team-christine.webp" alt="Christine Lovino" width="200" height="200" loading="lazy"><strong>Christine Lovino</strong><span class="role">Inhaberin / Backoffice</span><p>Zuständig für das Rechnungswesen und das Wohl des Teams.</p></li>
+      <li><img class="avatar" src="../assets/img/team-daniel.webp" alt="Daniel Frei" width="200" height="200" loading="lazy"><strong>Daniel Frei</strong><span class="role">Servicemonteur / Elektroprojektleiter Installation und Sicherheit</span></li>
+      <li><img class="avatar" src="../assets/img/team-patrizio.webp" alt="Patrizio Menini" width="200" height="200" loading="lazy"><strong>Patrizio Menini</strong><span class="role">Servicemonteur / Umbau</span><p>Der Basler. In der Freizeit steht die Fasnacht an erster Stelle.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Karriere -->
+<section class="band career" id="karriere" aria-labelledby="h-career">
+  <div class="container career-grid">
+    <div>
+      <p class="eyebrow" style="color:var(--ink)"><span class="bar sm" aria-hidden="true"></span>Karriere</p>
+      <h2 class="big" id="h-career">Lernen bei Lovino. Gestalte deine Zukunft.</h2>
+      <p class="lead" style="color:var(--ink)">Wir bilden laufend ein bis zwei Lernende aus. Du lernst im Familienbetrieb, mit direktem Draht zum Geschäftsführer.</p>
+      <div class="lehr">
+        <article><span class="tag">Offene Lehrstelle</span><h3>Elektroinstallateur/in EFZ</h3><p>Bewirb dich mit vollständiger Bewerbung und Foto.</p></article>
+        <article><span class="tag">Offene Lehrstelle</span><h3>Montage-Elektriker/in EFZ</h3><p>Bewirb dich mit vollständiger Bewerbung und Foto.</p></article>
+      </div>
+      <p>Auskunft gibt Daniele Lovino: <a class="tel" href="tel:+41564502727">056 450 27 27</a>. Bewerbungen an <a href="mailto:info@lovino-elektro.ch">info@lovino-elektro.ch</a></p>
+      <div class="apprentice">
+        <img class="avatar" src="../assets/img/team-mert.webp" alt="Mert Gür" width="72" height="72" loading="lazy">
+        <p style="margin:0"><strong>Mert Gür</strong><br>in Ausbildung bei uns</p>
+      </div>
+    </div>
+    <article class="job">
+      <span class="tag">Gesucht</span>
+      <h3>Elektro-Serviceinstallateur</h3>
+      <p>Sie arbeiten mit grosser Erfahrung und Präzision bei Firmen- und Privatkunden. Je anspruchsvoller die Aufgabe, desto grösser Ihre Motivation.</p>
+      <h4>Das erwartet Sie</h4>
+      <ul>
+        <li>Spannende, abwechslungsreiche Tätigkeit in engagiertem Team</li>
+        <li>Interne Weiterbildung und Aufstieg</li>
+        <li>Top ausgerüstetes Servicefahrzeug</li>
+      </ul>
+      <details>
+        <summary>Aufgaben und Profil anzeigen</summary>
+        <h4>Hauptaufgaben</h4>
+        <ul><li>Beratung und Betreuung unserer Kunden</li><li>Selbstständige Ausführung interessanter Serviceaufträge</li><li>Koordination der technischen Umsetzung</li></ul>
+        <h4>Ihr Profil</h4>
+        <ul><li>Berufslehre als Elektromonteur/-installateur EFZ mit mind. 3 Jahren Berufserfahrung</li><li>Von Vorteil: Elektro-Sicherheitsberater/Projektleiter</li><li>Selbstständig, loyal, zuverlässig, flexibel und belastbar</li><li>Führerausweis Kat. B, Deutsch in Wort und Schrift</li></ul>
+      </details>
+      <a class="btn btn-primary" href="tel:+41564502727"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Daniele Lovino anrufen</a>
+    </article>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section class="band" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="container">
+    <p class="eyebrow"><span class="bar sm" aria-hidden="true"></span>Kontakt</p>
+    <h2 class="big" id="h-kontakt">Schreiben Sie uns oder rufen Sie an.</h2>
+    <p class="lead">Da wir oft für unsere Kunden im Einsatz sind, rufen Sie uns bei Besuchen bitte vorab an.</p>
+    <div class="contact-grid">
+      <div>
+        <form class="form" id="form">
+          <div class="field"><label for="f-an">Ihr Anliegen</label>
+            <select id="f-an" name="anliegen" required>
+              <option>Störung</option><option>Reparatur</option><option>Kontrolle / Sicherheitsnachweis</option><option>Umbau</option><option>Alarm / Sicherheit</option><option>Weitere Leistungen</option><option>Anderes</option>
+            </select></div>
+          <div class="row">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="field"><label for="f-ort">PLZ und Ort des Einsatzes</label><input id="f-ort" name="ort" autocomplete="postal-code"></div>
+          <div class="field"><label for="f-msg">Was ist passiert, was möchten Sie?</label><textarea id="f-msg" name="msg" rows="4" required></textarea></div>
+          <small>Mit dem Absenden stimmen Sie der <a href="#datenschutz">Datenschutzerklärung</a> zu. Bei akuter Gefahr rufen Sie bitte direkt an.</small>
+          <div><button class="btn btn-primary" type="submit">Anfrage senden</button></div>
+        </form>
+        <div class="done" id="done" role="status" tabindex="-1" hidden>
+          <h3>Danke, Ihre Anfrage ist erfasst.</h3>
+          <p id="done-t">Wir melden uns bei Ihnen.</p>
+          <p><span class="ph">Prototyp – wird nicht gesendet</span></p>
+          <button class="btn btn-secondary" type="button" id="again">Neue Anfrage</button>
+        </div>
+      </div>
+      <div class="locs">
+        <article class="loc main">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Hauptsitz Windisch</h3>
+          <address>Lovino Elektro GmbH<br>Dohlenzelgstrasse 11<br>5210 Windisch</address>
+          <a class="tel" href="tel:+41564502727">056 450 27 27</a>
+          <p>Installation / Büro: Mo–Fr 07.15–12.00 und 13.00–18.00</p>
+        </article>
+        <article class="loc">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Filiale Niederrohrdorf</h3>
+          <address>Heitersbergstrasse 14<br>5443 Niederrohrdorf</address>
+          <a class="tel" href="tel:+41564502727">056 450 27 27</a>
+          <p><span class="ph">[Öffnungszeiten Filiale klären]</span></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="container">
+    <div class="ftr-grid">
+      <div>
+        <img src="../assets/img/logo-weiss.png" alt="Lovino Elektro" width="95" height="40">
+        <p>Familienbetrieb seit 1988. Geprüfter Houzy Handwerks-Partner.</p>
+      </div>
+      <div><h2>Windisch</h2><address>Lovino Elektro GmbH<br>Dohlenzelgstrasse 11<br>5210 Windisch<br><a href="tel:+41564502727">056 450 27 27</a></address></div>
+      <div><h2>Niederrohrdorf</h2><address>Filiale<br>Heitersbergstrasse 14<br>5443 Niederrohrdorf<br><a href="tel:+41564502727">056 450 27 27</a></address></div>
+      <div><h2>Seiten</h2><ul><li><a href="#service">Service</a></li><li><a href="#umbau">Umbau</a></li><li><a href="#alarm">Alarm</a></li><li><a href="#karriere">Karriere</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Lovino Elektro GmbH</span><div><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var b = document.querySelector('.burger'), m = document.getElementById('menu');
+  function set(o) { m.classList.toggle('open', o); b.setAttribute('aria-expanded', o); }
+  b.addEventListener('click', function () { set(!m.classList.contains('open')); });
+  m.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); b.focus(); } });
+  var sel = document.getElementById('f-an');
+  document.querySelectorAll('[data-anliegen]').forEach(function (a) {
+    a.addEventListener('click', function () { sel.value = a.getAttribute('data-anliegen'); });
+  });
+  var f = document.getElementById('form'), d = document.getElementById('done');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+    document.getElementById('done-t').textContent = 'Anliegen: ' + sel.value + '. Wir melden uns unter ' + document.getElementById('f-tel').value + '.';
+    f.hidden = true; d.hidden = false; d.focus();
+  });
+  document.getElementById('again').addEventListener('click', function () { f.reset(); d.hidden = true; f.hidden = false; sel.focus(); });
+})();
+</script>
+</body>
+</html>

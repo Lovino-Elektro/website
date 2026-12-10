@@ -1,0 +1,186 @@
+[
+  {
+    "url": "https://www.untitledui.com/",
+    "loadMs": 2858,
+    "initialRequests": 65,
+    "initialKB": 744,
+    "totalRequests": 279,
+    "totalKB": 744,
+    "failed": 221,
+    "hosts": 9,
+    "height": 52634,
+    "dom": 4714,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 32,
+      "weight": "700",
+      "font": "Times New Roman",
+      "text": "The ultimate Figma UI kit and React component library"
+    },
+    "fonts": [
+      "Times New Roman"
+    ],
+    "button": null,
+    "reducedMotionRules": 0,
+    "scripts": 21,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://magicui.design/",
+    "loadMs": 3724,
+    "initialRequests": 133,
+    "initialKB": 4736,
+    "totalRequests": 134,
+    "totalKB": 4749,
+    "failed": 71,
+    "hosts": 6,
+    "height": 3733,
+    "dom": 2085,
+    "canvas": 0,
+    "video": 3,
+    "iframes": 0,
+    "h1": {
+      "px": 72,
+      "weight": "600",
+      "font": "Geist",
+      "text": "UI library for Design Engineers"
+    },
+    "fonts": [
+      "Geist"
+    ],
+    "button": {
+      "text": "Search documentation...Search.",
+      "h": 32,
+      "radius": "8px",
+      "bg": "oklab(0.969998 -0.00000959635 0.0000227094 / 0.5)",
+      "color": "lab(48.496 0 0)",
+      "weight": "400",
+      "size": "14px"
+    },
+    "reducedMotionRules": 1,
+    "scripts": 168,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://www.smoothui.dev/",
+    "loadMs": 3296,
+    "initialRequests": 1,
+    "initialKB": 0,
+    "totalRequests": 1,
+    "totalKB": 0,
+    "failed": 1,
+    "hosts": 1,
+    "height": 900,
+    "dom": 3,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": null,
+    "fonts": [
+      "Times New Roman"
+    ],
+    "button": null,
+    "reducedMotionRules": 0,
+    "scripts": 0,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://www.retroui.io/",
+    "loadMs": 3310,
+    "initialRequests": 1,
+    "initialKB": 0,
+    "totalRequests": 1,
+    "totalKB": 0,
+    "failed": 1,
+    "hosts": 1,
+    "height": 900,
+    "dom": 3,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": null,
+    "fonts": [
+      "Times New Roman"
+    ],
+    "button": null,
+    "reducedMotionRules": 0,
+    "scripts": 0,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://www.reactbits.dev/",
+    "loadMs": 6933,
+    "initialRequests": 26,
+    "initialKB": 1631,
+    "totalRequests": 53,
+    "totalKB": 2302,
+    "failed": 2,
+    "hosts": 5,
+    "height": 9132,
+    "dom": 1201,
+    "canvas": 2,
+    "video": 1,
+    "iframes": 0,
+    "h1": {
+      "px": 41.76,
+      "weight": "500",
+      "font": "Geist",
+      "text": "Animated React components for websites people remember."
+    },
+    "fonts": [
+      "Geist",
+      "ui-monospace"
+    ],
+    "button": {
+      "text": "",
+      "h": 36,
+      "radius": "10px",
+      "bg": "rgba(255, 255, 255, 0.04)",
+      "color": "rgb(170, 170, 170)",
+      "weight": "500",
+      "size": "13px"
+    },
+    "reducedMotionRules": 35,
+    "scripts": 8,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://ui.shadcn.com/docs/skills",
+    "loadMs": 10069,
+    "initialRequests": 329,
+    "initialKB": 54967,
+    "totalRequests": 329,
+    "totalKB": 54967,
+    "failed": 3,
+    "hosts": 2,
+    "height": 2449,
+    "dom": 1033,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 30,
+      "weight": "600",
+      "font": "Geist",
+      "text": "Skills"
+    },
+    "fonts": [
+      "Geist",
+      "Geist Mono"
+    ],
+    "button": {
+      "text": "Search documentation...Search.",
+      "h": 32,
+      "radius": "10px",
+      "bg": "lab(96.52 -0.0000298023 0.0000119209)",
+      "color": "lab(0 0 0)",
+      "weight": "500",
+      "size": "14px"
+    },
+    "reducedMotionRules": 2,
+    "scripts": 243,
+    "motionSafe": 0
+  }
+]

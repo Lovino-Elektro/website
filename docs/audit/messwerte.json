@@ -1,0 +1,360 @@
+[
+  {
+    "url": "https://www.untitledui.com/",
+    "loadMs": 2829,
+    "initialRequests": 86,
+    "initialKB": 2732,
+    "totalRequests": 162,
+    "totalKB": 3741,
+    "failed": 7,
+    "hosts": 9,
+    "height": 20085,
+    "dom": 4714,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 44,
+      "weight": "600",
+      "font": "Inter",
+      "text": "The ultimate Figma UI kit and React component library"
+    },
+    "fonts": [
+      "Inter"
+    ],
+    "button": {
+      "text": "Untitled UI React",
+      "h": 46,
+      "radius": "8px",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(64, 64, 64)",
+      "weight": "600",
+      "size": "16px"
+    },
+    "reducedMotionRules": 0,
+    "scripts": 21,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://magicui.design/",
+    "loadMs": 3591,
+    "initialRequests": 132,
+    "initialKB": 4736,
+    "totalRequests": 133,
+    "totalKB": 4749,
+    "failed": 70,
+    "hosts": 6,
+    "height": 3733,
+    "dom": 2085,
+    "canvas": 0,
+    "video": 3,
+    "iframes": 0,
+    "h1": {
+      "px": 72,
+      "weight": "600",
+      "font": "Geist",
+      "text": "UI library for Design Engineers"
+    },
+    "fonts": [
+      "Geist"
+    ],
+    "button": {
+      "text": "Search documentation...Search.",
+      "h": 32,
+      "radius": "8px",
+      "bg": "oklab(0.969998 -0.00000959635 0.0000227094 / 0.5)",
+      "color": "lab(48.496 0 0)",
+      "weight": "400",
+      "size": "14px"
+    },
+    "reducedMotionRules": 1,
+    "scripts": 168,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://www.smoothui.dev/",
+    "loadMs": 3995,
+    "initialRequests": 101,
+    "initialKB": 6171,
+    "totalRequests": 156,
+    "totalKB": 6900,
+    "failed": 24,
+    "hosts": 4,
+    "height": 11731,
+    "dom": 2062,
+    "canvas": 3,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 52,
+      "weight": "600",
+      "font": "allo",
+      "text": "React components.Made to move."
+    },
+    "fonts": [
+      "allo",
+      "ui-monospace"
+    ],
+    "button": {
+      "text": "Start free",
+      "h": 36,
+      "radius": "8px",
+      "bg": "lab(98.26 0 0)",
+      "color": "lab(3.6999 0 0)",
+      "weight": "500",
+      "size": "14px"
+    },
+    "reducedMotionRules": 8,
+    "scripts": 86,
+    "motionSafe": 33
+  },
+  {
+    "url": "https://www.retroui.io/",
+    "loadMs": 3578,
+    "initialRequests": 20,
+    "initialKB": 0,
+    "totalRequests": 20,
+    "totalKB": 0,
+    "failed": 1,
+    "hosts": 1,
+    "height": 900,
+    "dom": 3,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": null,
+    "fonts": [
+      "Times New Roman"
+    ],
+    "button": null,
+    "reducedMotionRules": 0,
+    "scripts": 0,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://www.reactbits.dev/",
+    "loadMs": 4609,
+    "initialRequests": 26,
+    "initialKB": 1631,
+    "totalRequests": 53,
+    "totalKB": 2449,
+    "failed": 2,
+    "hosts": 5,
+    "height": 9132,
+    "dom": 1207,
+    "canvas": 5,
+    "video": 1,
+    "iframes": 0,
+    "h1": {
+      "px": 41.76,
+      "weight": "500",
+      "font": "Geist",
+      "text": "Animated React components for websites people remember."
+    },
+    "fonts": [
+      "Geist",
+      "ui-monospace"
+    ],
+    "button": {
+      "text": "",
+      "h": 36,
+      "radius": "10px",
+      "bg": "rgba(255, 255, 255, 0.04)",
+      "color": "rgb(170, 170, 170)",
+      "weight": "500",
+      "size": "13px"
+    },
+    "reducedMotionRules": 35,
+    "scripts": 8,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://ui.shadcn.com/docs/skills",
+    "loadMs": 10576,
+    "initialRequests": 329,
+    "initialKB": 55119,
+    "totalRequests": 329,
+    "totalKB": 55119,
+    "failed": 0,
+    "hosts": 2,
+    "height": 2449,
+    "dom": 1033,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 30,
+      "weight": "600",
+      "font": "Geist",
+      "text": "Skills"
+    },
+    "fonts": [
+      "Geist",
+      "Geist Mono"
+    ],
+    "button": {
+      "text": "Search documentation...Search.",
+      "h": 32,
+      "radius": "10px",
+      "bg": "lab(96.52 -0.0000298023 0.0000119209)",
+      "color": "lab(0 0 0)",
+      "weight": "500",
+      "size": "14px"
+    },
+    "reducedMotionRules": 2,
+    "scripts": 243,
+    "motionSafe": 0
+  },
+  {
+    "url": "https://lovinoelektro.ch/",
+    "loadMs": 13813,
+    "initialRequests": 103,
+    "initialKB": 6924,
+    "totalRequests": 103,
+    "totalKB": 6924,
+    "failed": 3,
+    "hosts": 3,
+    "height": 8552,
+    "dom": 873,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 2,
+    "h1": {
+      "px": 40,
+      "weight": "600",
+      "font": "Barlow",
+      "text": "Lovino Elektro, ihr Elektriker in der Region Windisch, Brugg und Niede"
+    },
+    "fonts": [
+      "Times New Roman",
+      "Lato",
+      "Barlow"
+    ],
+    "button": {
+      "text": "Service Anfrage",
+      "h": 39,
+      "radius": "3px",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(255, 77, 0)",
+      "weight": "500",
+      "size": "15px"
+    },
+    "reducedMotionRules": 7,
+    "scripts": 31,
+    "motionSafe": 0
+  },
+  {
+    "url": "http://localhost:8765/v1/index.html",
+    "loadMs": 796,
+    "initialRequests": 16,
+    "initialKB": 939,
+    "totalRequests": 27,
+    "totalKB": 1699,
+    "failed": 0,
+    "hosts": 3,
+    "height": 8299,
+    "dom": 501,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 60,
+      "weight": "700",
+      "font": "Barlow Semi Condensed",
+      "text": "Ihr Elektriker in Windisch, Brugg und Niederrohrdorf"
+    },
+    "fonts": [
+      "Barlow",
+      "Barlow Semi Condensed",
+      "Arial"
+    ],
+    "button": {
+      "text": "Zum Inhalt springen",
+      "h": 51,
+      "radius": "0px",
+      "bg": "rgb(29, 30, 32)",
+      "color": "rgb(255, 255, 255)",
+      "weight": "400",
+      "size": "17px"
+    },
+    "reducedMotionRules": 1,
+    "scripts": 1,
+    "motionSafe": 0
+  },
+  {
+    "url": "http://localhost:8765/v2/index.html",
+    "loadMs": 880,
+    "initialRequests": 16,
+    "initialKB": 893,
+    "totalRequests": 24,
+    "totalKB": 1828,
+    "failed": 0,
+    "hosts": 3,
+    "height": 7387,
+    "dom": 525,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 56,
+      "weight": "700",
+      "font": "Barlow Semi Condensed",
+      "text": "Ihr Elektriker in Windisch: Service, Umbau, Alarm."
+    },
+    "fonts": [
+      "Barlow",
+      "Barlow Semi Condensed",
+      "Arial"
+    ],
+    "button": {
+      "text": "Zum Inhalt springen",
+      "h": 51,
+      "radius": "0px",
+      "bg": "rgb(29, 30, 32)",
+      "color": "rgb(255, 255, 255)",
+      "weight": "400",
+      "size": "17px"
+    },
+    "reducedMotionRules": 1,
+    "scripts": 1,
+    "motionSafe": 0
+  },
+  {
+    "url": "http://localhost:8765/v3/index.html",
+    "loadMs": 825,
+    "initialRequests": 19,
+    "initialKB": 977,
+    "totalRequests": 30,
+    "totalKB": 1968,
+    "failed": 0,
+    "hosts": 3,
+    "height": 8961,
+    "dom": 458,
+    "canvas": 0,
+    "video": 0,
+    "iframes": 0,
+    "h1": {
+      "px": 84,
+      "weight": "700",
+      "font": "Barlow Semi Condensed",
+      "text": "Ihr Elektriker aus der Region. Persönlich."
+    },
+    "fonts": [
+      "Barlow",
+      "Barlow Semi Condensed",
+      "Arial"
+    ],
+    "button": {
+      "text": "Zum Inhalt springen",
+      "h": 51,
+      "radius": "4px",
+      "bg": "rgb(29, 30, 32)",
+      "color": "rgb(255, 255, 255)",
+      "weight": "400",
+      "size": "17px"
+    },
+    "reducedMotionRules": 1,
+    "scripts": 1,
+    "motionSafe": 0
+  }
+]

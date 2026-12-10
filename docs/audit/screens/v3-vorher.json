@@ -1,0 +1,132 @@
+{
+  "url": "http://localhost:8765/v3/index.html",
+  "axe": {
+    "normal": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "n": 2,
+        "sample": "p:nth-child(5) > .tel[href=\"tel:+41564502727\"]"
+      },
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "n": 1,
+        "sample": "aside"
+      }
+    ],
+    "reduced": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "n": 2,
+        "sample": "p:nth-child(5) > .tel[href=\"tel:+41564502727\"]"
+      },
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "n": 1,
+        "sample": "aside"
+      }
+    ]
+  },
+  "keyboard": {
+    "stops": 41,
+    "noRing": [],
+    "notVisible": [],
+    "obscured": [
+      "A:Zum Inhalt springen@8,8"
+    ]
+  },
+  "widths": [
+    {
+      "w": 320,
+      "over": 7,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 360,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 390,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 414,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 480,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 600,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 768,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 1024,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 1280,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 1440,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    },
+    {
+      "w": 1920,
+      "over": 0,
+      "smallTargets": 1,
+      "small": [
+        "A:Datenschutzerklärung 135x17"
+      ]
+    }
+  ],
+  "targets": {}
+}
